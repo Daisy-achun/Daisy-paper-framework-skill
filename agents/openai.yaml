@@ -1,0 +1,7 @@
+interface:
+  display_name: "CV Paper Architecture Diagram"
+  short_description: "Build editable top-venue paper framework figures"
+  brand_color: "#5B7A9D"
+  default_prompt: "Use $cv-paper-architecture-diagram to turn this Method section into an editable, publication-ready paper framework figure."
+policy:
+  allow_implicit_invocation: true
