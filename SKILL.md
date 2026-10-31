@@ -1,110 +1,94 @@
 ---
 name: CV paper architecture diagram
 description: >-
-  Use when drawing or regenerating a publication-ready network architecture
-  figure for a CV/ML paper (CVPR, ICCV, TPAMI style), from a Method description
-  or module breakdown.
+  Use when drawing or regenerating a publication-ready CV/ML paper figure
+  (framework overview or network architecture) in CVPR/ICCV/NeurIPS
+  style—multi-panel pastels, real thumbnails, tensor cuboids, attention maps,
+  prompt banks, losses, exploded modules—from Method text or a reference figure.
 ---
 # CV paper architecture diagram
 
-Produce a **CVPR/ICCV/TPAMI-quality** network architecture figure from Method text. Prefer **programmatic SVG** (or PDF) over a freehand image model so alignment, fonts, and colors stay exact; use an image model only as a last resort, then redraw critical parts in SVG if needed.
+Produce a **top-venue** figure (CVPR / ICCV / NeurIPS / TPAMI), not a bare flowchart.
 
-## Inputs
+**Gold-standard motifs** (study these patterns; do not copy proprietary art):
+- Multi-stage **framework cards** (inference loop + SFT + RL; real crops / heatmaps / JSON answers)
+- Dense **network pipelines** (dual encoders → alignment with sim matrices → interaction → task heads + side MGCA inset)
+- **Prompt / CLIP-style** systems (frozen❄ / trainable🔥 layers, cosine `C` nodes, real/fake prompt repositories, PFM flow with distribution plots, PWCL pull–push inset)
 
-Ask only for what is missing:
+Prefer **programmatic SVG/PDF**. Use an image model only for photo / heatmap / distribution insets, then composite into SVG.
 
-1. **Method text** (required) — Method section or module list with data flow.
-2. **Scope** — full pipeline, one module zoom, or both (default: full + 1–2 key zooms).
-3. **Canonical names** — paper’s module / tensor names if known.
-4. **Aspect** — single-column (~\linewidth) or double-column / full page width.
-5. **Format** — default: **SVG + 300–600 dpi PNG** (white background).
+## Figure types
 
-## Design principles (what makes the figure “look published”)
+| Type | When | Layout cue |
+|------|------|------------|
+| **A. Framework overview** | Agent / multi-stage training | 2–3 pastel region cards; top = inference with real example trajectory |
+| **B. Network architecture** | Modules, tensors, losses | L→R rail; dashed groups; **right or bottom exploded inset** for the novel block |
+| **C. Prompt / contrastive system** | Prompt banks, CLIP heads, flow modules | Outer rounded canvas; top classification rail; mid prompt repos; bottom-left PFM zoom; bottom-right contrastive sketch |
+| **A+B / B+C** | Full method | Stack panels; share one legend |
 
-1. **One glance story:** a reader should read Input → … → Output left-to-right in under 3 seconds.
-2. **Hierarchy, not wallpaper:** main path = large rounded rects; internals = smaller nested panels; never equal visual weight for every box.
-3. **Fewer boxes, clearer ops:** merge trivial 1×1 / reshape steps into labeled arrows; keep only semantically named stages.
-4. **Consistent rhythm:** identical block height on the main rail; equal gutters; shared corner radius; shared stroke weight.
-5. **Typography that prints:** sans (e.g. Helvetica / Inter / Source Sans); main labels 9–11 pt equivalent; small captions 7–8 pt; never overlapping strokes.
-6. **Color = role, not decoration:** same role → same fill everywhere; reserve peach only for “special” modules called out in the Method.
+## What “顶会图” requires
 
-## Visual system (strict)
+1. **Concrete chips** — real input thumbnails, attn/sim heatmaps, distribution contours, JSON / short text bubbles.
+2. **Named math** — `ε_V`, `ε_mm`, `ℒ_·`, `X_cls`, `φ^g`, MatMul→Scale→Softmax, cosine `C`, margin.
+3. **Region cards** — cream / blue / lavender / mint / soft-gray outer shell; dashed sub-boxes.
+4. **Tensor / token language** — cuboids, `i_pat`/`i_cls`, prompt slots `1…L`.
+5. **Trainable vs frozen** — flame 🔥 vs snowflake ❄ (or red/blue badges) on encoders / LoRA / PWCL layers.
+6. **Op legend** — `+` sum, `C` cosine, `×` mul; place once top-right.
+7. **Hero module** — one peach/pink novel block + dashed leader to inset (MGCA / PFM / PWCL).
+8. **Dual streams** when Method has image+text — separate encoders, meet at ⊕ or shared head.
+9. **Soft density** — packed, grid-aligned, gutters ≥ 8 px; optional `rgba(0,0,0,.06)` card shadow only.
+
+## Visual system
 
 | Role | Fill | Stroke |
 |------|------|--------|
-| Processing / conv / MLP | `#D0E0F0` | `#5B7A9D` 1–1.25 px |
-| Attention / gated / novel module | `#FAD7C5` | `#C48B6A` 1–1.25 px |
-| Backbone / shared trunk | `#E8EEE8` or `#E6E6E6` | `#7A8A7A` |
-| Input / output / data | `#F7F7F7` | `#999999` |
+| Vision / processing | `#D6E6F5` | `#5B7A9D` |
+| Text / LLM | `#D9E8F8` | `#5B7A9D` |
+| Novel / heads / fake bank | `#F7D6C8` / `#F5C6C8` | `#C48B6A` / `#C47A8A` |
+| Real bank / positive | `#D8F0D8` | `#5A9A5A` |
+| Encoder trapezoid | `#C8D9EC` | `#5B7A9D` |
+| Region: cream / blue / lavender / mint / shell | `#FFF6E0` / `#EAF2FB` / `#F0EAF8` / `#E7F2E9` / `#F2F3F5` | matching muted |
 | Canvas | `#FFFFFF` | — |
-| Arrows, op circles, dashed leaders | — | `#222222` |
 
-- Flat 2D only: no drop shadows, bevels, gradients, glow, or photoreal 3D.
-- Tensors: isometric **flat-shaded** cubes *or* patch stacks — one convention per figure.
-- Ops: small circles with `+` / `×` / `C` (concat); aligned on arrow midpoints.
-- Arrows: thin, Manhattan or straight; arrowheads small and uniform.
-- Exploded modules: dashed leader from a main-rail block to a **rounded inset** below or above; inset has a light `#F0F0F0` panel background and its own mini L→R flow.
-- Optional legend (bottom-left): 3–5 swatches max, only if color roles are non-obvious.
+Arrows: main `#4A6FA5`; dashed gray for zoom/contains. Fonts: Helvetica/Inter; title 12–14; body 9–11; math italic.
 
-## Layout recipe
+## Layout recipes
 
+**Type B**
 ```
-[ Input ] → [ Backbone … ] → [ Key module* ] → [ Head ] → [ Output ]
-                              |
-                              +···· dashed ····> [ Exploded inset: internal L→R ]
+[photo|captions] → [ε_V|ε_T] → [LMA: sim mats + ℒ] → [ε_mm (Self-Attn, Novel*, FFN) ⊕] → [heads] → losses
+                                                      └- dashed → [Novel inset: QKV, Attn vs GT, ℒ]
 ```
 
-- Main rail on one horizontal baseline; vertical offsets only for skip connections (draw as thin arcs or Manhattan U-turns behind the rail).
-- Skip / residual: lighter stroke (`#888`) so they don’t compete with the main path.
-- Width budget: aim for ≤ 8 main-rail stages; if more, group into super-blocks and explode the dense ones.
+**Type C**
+```
+[img] → [Encoder: frozen 0–11 | 🔥 PWCL+LoRA 12–23] → X_cls --C--> avg → Real|Fake
+        └→ PPM: X_g/cls/r/f → PFM → φ → ⊕ Real/Fake Prompt Repos → frozen Text Enc → emb
+Bottom: [PFM: Linear/Softplus stack → simple dist → MC sample → Φ_0…Φ_K → complex dist]
+        [PWCL: patches; pull close / push far; margin]
+```
+
+**Type A** — cream inference (Think→Tool→Obs + tools + trajectory), blue SFT, lavender RL rewards.
 
 ## Workflow
 
-1. **Structure sheet (text first)**  
-   List stages: `name | role(processing|attention|backbone|io) | inputs→outputs | needs_explode?`.  
-   Drop any step that doesn’t change the story.
+1. Classify A / B / C from Method (or user reference PNGs).
+2. Structure sheet: stages, roles, tensors, losses, insets needed (photo, heatmap, repo slots, dist plot).
+3. Wireframe region cards → rail → insets (~28% width for side zoom).
+4. Draw SVG with exact hex; composite raster insets if needed.
+5. Legend + caption; export SVG + PNG @ ≥2×.
+6. **Hard QA**
+   - [ ] Not an empty-box PPT flowchart
+   - [ ] ≥1 concrete visual chip when Method allows
+   - [ ] Novel block has dashed inset
+   - [ ] Frozen/trainable marked if Method says so
+   - [ ] Losses/symbols match Method — no invented modules
+   - [ ] Pastels only; no neon / heavy 3D
 
-2. **Wireframe**  
-   Place main-rail boxes on a grid (e.g. 8 px or 0.25 cm). Mark inset anchors. Confirm L→R story.
+## Anti-patterns
 
-3. **Draw (prefer SVG)**  
-   Implement with SVG/HTML/CSS, matplotlib FancyBbox, or Graphviz→SVG — whatever keeps **exact hex colors and grid snap**.  
-   Round corners ~6–8 px; pad text inside boxes; center labels.
-
-4. **Polish pass**  
-   - Align centers of stacked arrows  
-   - Equal spacing between main blocks  
-   - Crop whitespace but keep ≥ margin for journal crop  
-   - Check B&W photocopy: roles still separable via stroke/label, not only hue
-
-5. **Export**  
-   - `figure-architecture.svg` (editable)  
-   - `figure-architecture.png` @ ≥ 2× / 300 dpi, white bg, no JPEG artifacts  
-   - Optional PDF for camera-ready
-
-6. **Hard QA (fail any → fix before send)**  
-   - [ ] Invented modules? (must match Method)  
-   - [ ] Neon / shadow / 3D chrome?  
-   - [ ] Main path unreadable or zigzagging without reason?  
-   - [ ] Overlapping text or arrows through labels?  
-   - [ ] Peach used on ordinary conv blocks?  
-   - [ ] Inset missing dashed leader?  
-   - [ ] Files attached + one-line caption of stages drawn
-
-## Image-model fallback (only if SVG path blocked)
-
-Use this brief, then **trace or rebuild** messy parts in SVG:
-
-> Scientific architecture diagram, CVPR style, flat 2D vector, white background, Morandi pastels only (#D0E0F0 processing, #FAD7C5 attention, pale gray-green backbone). Strict left-to-right pipeline, grid-aligned rounded rectangles, thin black Manhattan arrows, small +/× circles, isometric flat tensor cubes, dashed leaders to exploded module inset below, sparse labels, high print contrast, no shadows no 3D bevel no photorealism, uncluttered, publication figure.
->
-> Technical content:
-> (paste structured stage list + Method excerpt)
-
-Negative cues to include: `3D render, glossy, neon, drop shadow, cluttered, watermark, screenshot UI, handwritten`.
+Equal-weight empty rects; no tensors/losses/examples; peach everywhere; rainbow arrows; one-shot whole-figure diffusion as final art.
 
 ## Delivery
 
-Return the figure files and a short caption, e.g.  
-`Fig. X. Overview of … (blue: processing; peach: attention). Inset: …`
-
-Do not invent architecture; do not ship a cluttered or non-grid draft.
+SVG + PNG + one paper-style caption line.
