@@ -1,7 +1,12 @@
 interface:
-  display_name: "CV Paper Architecture Diagram"
-  short_description: "Build editable top-venue paper framework figures"
+  display_name: "CV Paper Framework Diagram"
+  short_description: "Editable top-venue paper framework / pipeline figures"
   brand_color: "#5B7A9D"
-  default_prompt: "Use $cv-paper-architecture-diagram to turn this Method section into an editable, publication-ready paper framework figure."
+  default_prompt: >-
+    Use $paper-framework-diagram (quality gates) and
+    $cv-paper-architecture-diagram (PPT workflow) to turn this Method into an
+    editable publication-ready Fig.1. Follow my reference figures; do not force
+    a single layout. Large type, no overlap/overflow, true math subscripts,
+    accurate chips; export editable PPTX + SVG + PNG.
 policy:
   allow_implicit_invocation: true

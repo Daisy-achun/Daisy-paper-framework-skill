@@ -10,6 +10,13 @@ description: >-
 
 # CV paper architecture diagram
 
+**Quality gates:** also follow `paper-framework-diagram` (repo root `SKILL.md`
+and `.cursor/skills/paper-framework-diagram/`). Prefer those gates for
+typography, layout integrity, true math subscripts, accurate chips, and
+editable PPTX. Do **not** force any single paper layout (e.g. ATAR). Do **not**
+treat removed `examples/` demos as style truth — use the user Method and their
+reference figures.
+
 Turn a paper method into a technically faithful, publication-ready figure. The
 default deliverable is an editable `.pptx` plus a vector `.pdf` and a
 high-resolution raster export. Use the existing SVG generator only as a
