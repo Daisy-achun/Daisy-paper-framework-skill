@@ -1,13 +1,23 @@
 # CV paper architecture diagram
 
-Reusable skill for drawing **publication-ready network architecture figures** (CVPR / ICCV / IEEE TPAMI style) from a Method description.
+Reusable skill for **publication-ready** CV/ML paper figures (CVPR / ICCV / NeurIPS style).
 
-## Install in Cursor
+## Install
 
-Copy `.cursor/skills/cv-paper-architecture-diagram/` into your project (or personal skills folder), or paste `SKILL.md` into Grok Bot / Cursor skills.
+- Cursor: copy `.cursor/skills/cv-paper-architecture-diagram/` into a project
+- Or use [SKILL.md](./SKILL.md) with Grok Bot / Cursor skills
 
-## Usage
+## Examples
 
-Provide the Method text (and optional scope / names). The skill prefers programmatic SVG + high-res PNG with a fixed Morandi palette and left-to-right pipeline layout.
+| File | Description |
+|------|-------------|
+| [examples/figure-two-stage-v3.png](./examples/figure-two-stage-v3.png) | Two-stage detection + LLM explanation demo |
+| [examples/figure-architecture-v2.png](./examples/figure-architecture-v2.png) | Type-B alignment / MGCA-style pipeline |
+| [examples/generate_two_stage_figure.py](./examples/generate_two_stage_figure.py) | Python script that writes the SVG (and PNG via `cairosvg`) |
 
-See [SKILL.md](./SKILL.md) for the full recipe.
+```bash
+cd examples
+python3 generate_two_stage_figure.py   # needs: pip install cairosvg
+```
+
+Figures are **programmatic SVG** (rects/text/arrows in Python), not diffusion one-shots.
