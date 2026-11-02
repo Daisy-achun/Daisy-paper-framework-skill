@@ -65,4 +65,3 @@ If PowerPoint is unavailable, try Keynote or LibreOffice and state the choice.
 If no presentation GUI is available, use the repository's programmatic SVG
 path, preserve vector output, and report that an editable PowerPoint file could
 not be produced. Do not silently present an SVG or screenshot as a PPTX.
-

@@ -1,23 +1,36 @@
 ---
 name: cv-paper-architecture-diagram
 description: >-
-  Create or refine publication-ready computer-vision and machine-learning
-  paper framework diagrams. Use when a user provides Method text, a reference
-  figure, or an existing PPT and wants a top-venue-quality editable PowerPoint
-  figure, with optional AI-generated visual directions and high-resolution
-  PDF/PNG/TIFF exports.
+  Create or refine publication-ready computer-science paper framework,
+  system, pipeline, algorithm, and method diagrams. Use with a paper Method,
+  system description, algorithm, reference figure, or existing PPT across
+  systems, software engineering, algorithms, databases, networking, security,
+  distributed computing, HCI, and AI/ML/CV. Produce an editable PowerPoint
+  figure with optional visual directions and PDF/PNG/TIFF exports. Do not use
+  for decorative infographics or generic slide styling without a paper method.
 ---
 
-# CV paper architecture diagram
+# Computer-science paper architecture diagram
 
-**Quality gates:** also follow `paper-framework-diagram` (repo root `SKILL.md`
-and `.cursor/skills/paper-framework-diagram/`). Prefer those gates for
-typography, layout integrity, true math subscripts, accurate chips, and
-editable PPTX. Do **not** force any single paper layout (e.g. ATAR). Do **not**
-treat removed `examples/` demos as style truth — use the user Method and their
-reference figures.
+**Quality gates:** when `paper-framework-diagram` is installed, use it with
+this skill. Its quality gates take precedence for typography, layout integrity,
+true math subscripts, accurate chips, and editable PPTX. This skill also
+contains enough guidance to run by itself. Do **not** force any single paper
+layout (e.g. ATAR). Do **not** treat repository demos as style truth — use the
+user Method and their reference figures.
 
-Turn a paper method into a technically faithful, publication-ready figure. The
+## Host portability
+
+Use the host's available filesystem, image, PDF, PowerPoint, and computer-use
+tools. Tool names and GUI integrations differ across Claude Code, Codex, and
+Cursor, so never hard-code a host-specific tool call. If a GUI or image
+generator is unavailable, use a deterministic SVG/PDF/PPTX path when possible
+and report which deliverables could not be produced. Resolve all links in this
+skill relative to its own `references/` directory.
+
+The legacy skill name remains `cv-paper-architecture-diagram` for compatibility,
+but the scope covers computer-science research broadly, not only computer
+vision. Turn a paper method into a technically faithful, publication-ready figure. The
 default deliverable is an editable `.pptx` plus a vector `.pdf` and a
 high-resolution raster export. Use the existing SVG generator only as a
 fallback or as a way to prototype a difficult composition; do not flatten the
@@ -31,12 +44,10 @@ final figure into one screenshot when a native PowerPoint edit is possible.
   spacing, typography, connectors, and visual polish. Save a versioned copy
   before editing an existing deck.
 - Prefer PowerPoint through the host's computer-use integration when it is
-  available. In Codex this may be `mcp__cua_repl`; in Cursor, use its
-  configured computer-use MCP or equivalent GUI tool. Do not assume either
-  host has GUI automation or image generation configured. Use Keynote or
-  LibreOffice only as a stated fallback. If no GUI application is available,
-  produce the best editable SVG/PDF approximation and clearly report that no
-  PPT GUI edit was performed.
+  available. Do not assume any host has GUI automation or image generation
+  configured. Use Keynote or LibreOffice only as a stated fallback. If no GUI
+  application is available, produce the best editable SVG/PDF approximation
+  and clearly report that no PPT GUI edit was performed.
 - Keep labels editable. Use generated images only for visual direction and
   concrete raster chips such as a photo crop, heatmap, mask, or distribution
   inset; never rely on generated raster text for technical labels.
@@ -56,20 +67,25 @@ outer margin. Build a short content truth table before drawing:
 
 | Item | Required content |
 |---|---|
-| Inputs/outputs | Images, text, masks, tokens, logits, predictions |
-| Stages | Inference, pretraining, SFT, RL, ablations, or other phases |
-| Modules | Exact names and trainable/frozen status |
-| Operators | Attention, concat, sum, cosine, matmul, sampling, routing |
-| Objectives | Exact loss symbols and what each compares |
+| Inputs/outputs | Data, requests, events, queries, states, messages, tensors, predictions |
+| Stages | Preprocessing, execution, training, deployment, evaluation, or other phases |
+| Components | Exact modules, services, algorithms, actors, and state ownership |
+| Operators | Transformations, control flow, synchronization, communication, or mathematical operations |
+| Objectives | Exact losses, cost functions, invariants, metrics, or decision criteria |
 | Novelty | One hero block and the detail that deserves an inset |
 
-Classify the composition as Type A, B, C, or a combination:
+Choose a composition that fits the research contribution. Examples include:
 
-- **Type A, framework overview:** staged training or agent/inference loops.
-- **Type B, network architecture:** encoders, tensors, attention, heads, and
-  losses on a left-to-right rail.
-- **Type C, prompt/contrastive system:** prompt banks, frozen/trainable blocks,
-  cosine heads, PFM/PWCL-like flow, or distribution insets.
+- **System overview:** services, actors, data stores, trust boundaries, and
+  control/data paths.
+- **Algorithm or theory:** inputs, ordered operations, branch/loop conditions,
+  invariants, and outputs; keep equations tied to the source.
+- **Data or query pipeline:** stages, transformations, intermediate forms,
+  indexes, schedulers, and measured outputs.
+- **Learning or inference method:** encoders, prompts, trainable/frozen
+  components, objectives, tools, and evaluation, when present in the paper.
+- **Interaction or protocol:** users/agents/peers, messages, states, timing,
+  and feedback paths.
 
 ### 2. Generate a visual direction before building the figure
 
@@ -106,8 +122,7 @@ explain it in a dashed zoom inset rather than repeating the same decoration.
 
 ### 4. Build the editable figure in PowerPoint with Computer Use
 
-Use the host's computer-use integration when available (`mcp__cua_repl` in
-Codex, or the configured equivalent in another host). Start by inspecting the
+Use the host's computer-use integration when available. Start by inspecting the
 current desktop state, select the presentation app, open the user's `.pptx` or
 create a new deck, and confirm the canvas before placing objects. A detailed
 interaction checklist is in [references/ppt-computer-use.md](references/ppt-computer-use.md).

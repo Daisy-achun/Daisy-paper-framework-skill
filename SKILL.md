@@ -1,22 +1,27 @@
 ---
 name: paper-framework-diagram
 description: >-
-  Draw publication-ready CV/ML paper framework, pipeline, and architecture
-  figures (论文流程图 / Fig.1 / method diagram). Use for any request to draw,
+  Draw publication-ready computer-science paper framework, pipeline, system,
+  and method figures (论文流程图 / Fig.1 / method diagram). Use for any request to draw,
   redraw, polish, or export such figures. Enforces top-venue visual grammar
   from real top-venue refs: large readable type, no text/image overlap, true
   math subscripts, accurate flowchart chips, editable PPTX — not low-quality
   demos or flattened screenshots. Composition follows the Method and the
-  user's refs; do not force any single paper's layout (e.g. ATAR).
+  user's refs; do not force any single paper's layout (e.g. ATAR). Do not use
+  for decorative infographics or generic slide styling without a paper method.
 ---
 
-# Paper framework / pipeline diagram
+# Computer-science paper framework / pipeline diagram
 
 ## When to use
 
-Trigger on: 论文流程图, pipeline/architecture/framework figure, Fig.1 method
-diagram, agent loop, tool bank, SFT/GRPO training figure, or polish of an
-existing paper figure/PPTX.
+Trigger on: computer-science paper figure, 论文流程图, pipeline/architecture/
+framework/system/method figure, Fig.1, algorithm flow, system workflow, agent
+loop, database query plan, compiler pipeline, network protocol, security
+pipeline, distributed workflow, HCI interaction flow, ML/CV training figure,
+or polish of an existing paper figure/PPTX. Apply across computer science,
+including systems, software engineering, algorithms and theory, databases,
+networking, security, distributed computing, HCI, and AI/ML/CV.
 
 Also follow this skill when another architecture-diagram skill is present;
 **prefer this skill’s quality gates** if they conflict with demo SVGs.
@@ -30,6 +35,21 @@ Also follow this skill when another architecture-diagram skill is present;
 5. **Editable deliverable** — native PPTX shapes + SVG vector; never “PPTX =
    one pasted PNG” as the master.
 6. **Learn from the user’s real top-venue refs**, not misplaced GitHub demos.
+
+## Host portability
+
+This is an instruction-only Agent Skill. It must work when loaded by Claude
+Code, Codex, or Cursor from any supported skill directory. Use the host's
+available filesystem, image, PDF, PowerPoint, and computer-use tools; do not
+assume a tool name, GUI application, shell, or image-generation integration.
+If a requested capability is unavailable, continue with the best deterministic
+fallback and state the limitation in the delivery note. Never claim that a
+PPTX, PDF, or raster export was created without checking the file on disk.
+
+The `references/` directory is part of this skill. Resolve links relative to
+the directory containing this `SKILL.md`; do not depend on the repository root
+or on another skill being installed. The companion skill may be used together
+with this one, but this file remains complete on its own.
 
 ---
 
@@ -59,22 +79,25 @@ Apply all of these; they are the common advantages of the user’s refs:
    Dense 7–8pt walls are banned.
 2. **Fewer words, larger size** — shorten labels so type can grow. Prefer
    `go_high` over a sentence inside a card.
-3. **Soft pastel stage shells** — one fill per major panel:
-   cream/yellow = inference; blue = SFT; lavender/peach = RL/GRPO;
-   mint/green = tools / novel inset.
+3. **Semantic color roles** — assign restrained colors to the paper's actual
+   stages, actors, trust boundaries, or data classes. Example mappings are
+   defaults only; do not reuse a palette when its meanings do not fit.
 4. **One peach/coral hero** — novel module once, stronger stroke; details in
    inset or dashed leader — not peach everywhere.
-5. **Concrete chips** — input crop, attention/ELA/residual maps, JSON answer
-   bubbles. Chips have borders; **no text baked into the image**; labels outside.
+5. **Concrete visual evidence** — use a real input crop, intermediate
+   representation, query/result sample, protocol message, state snapshot, plot,
+   or other domain-appropriate artifact when it clarifies the method. Keep
+   labels outside images; do not bake technical text into generated assets.
 6. **Consistent color roles** across the whole figure (route vs tool vs
    observe / real vs fake / trainable vs frozen).
 7. **Sparse 🔥 / ❄ / ⚙** with a single top-right legend.
 8. **Concrete examples when they help** — domain paths, sample I/O, or
    short trajectories only if the Method is agentic / multi-step; skip if
    the figure is a pure network rail or loss diagram.
-9. **Training stages when present** — if the Method has SFT/RL/GRPO, use
-   separate colored panels with reward/group samples as needed — not a
-   formula-only strip. Omit this block when the figure is inference-only.
+9. **Stages when present** — show the paper's actual phases (such as
+   preprocessing/execution, train/deploy, setup/query/measurement, or protocol
+   states) as distinct panels when that improves comprehension. Omit phases
+   irrelevant to the contribution.
 10. **Clean connectors** — solid = data flow; dashed = optional / inset;
     operators (⊕, C) as clear circles.
 
@@ -145,19 +168,24 @@ If both text and image are needed in one card:
 
 ---
 
-## Asset / chip generation
+## Domain assets and evidence
 
-Generate chips when missing — **only** flowchart-ready, accurate assets:
+Add compact visual evidence when it helps explain the method. Examples include:
 
-| Allowed | Forbidden |
-|---------|-----------|
-| Input scene crop matching domain | Decorative posters / unrelated art |
-| Grad-CAM-like attention | Text/watermarks/UI chrome inside image |
-| ELA / high-pass / noise residual | Vague “AI slop” textures that don’t match role |
-| Small square/rect, thin border | Oversized hero photos as the whole figure |
+| Domain | Useful evidence |
+|--------|-----------------|
+| CV / ML | Input crops, attention maps, masks, embeddings, or output examples |
+| Systems / distributed computing | Nodes, queues, traces, placement, or message snippets |
+| Databases / data systems | Query plans, schema fragments, indexes, or result samples |
+| Compilers / programming languages | Source-to-IR-to-code stages, AST fragments, or type/state transitions |
+| Networking / security | Protocol messages, trust boundaries, packet/state transitions, or threat surfaces |
+| HCI / interactive systems | User actions, interface states, feedback, or study task flow |
+| Algorithms / theory | Compact pseudocode structure, recurrence, invariant, or proof dependency |
 
-Workflow: generate → **visual QA** → center-crop → resize → `figures/chips/` →
-embed (SVG data-URI or PPTX `add_picture`). Reject and regenerate on fail.
+Use evidence from the paper or clearly marked illustrative examples. Never
+invent empirical results or present synthetic evidence as measured data.
+Generated assets may not contain technical text, watermarks, UI chrome, or
+decorative material unrelated to the method.
 
 Do **not** invent fake metrics or dataset screenshots that claim to be real
 results.
@@ -166,19 +194,23 @@ results.
 
 ## Composition templates
 
-Choose from Method + user refs — **no default paper layout**. Not every
-figure should look like an agent loop + trajectory strip.
+Choose from the paper's method and user references — **no default paper layout**.
 
-- **Type A — Agent / multi-stage**: inference loop + tools + optional
-  trajectories; training panels if the Method has SFT/RL.
-- **Type B — Network rail**: L→R encoders → fusion → heads; optional right
-  inset for the novel block.
-- **Type C — Prompt / contrastive**: dual streams, frozen/trainable badges,
-  cosine / loss marks.
-- **Hybrid / custom**: follow the user's Method narrative and any reference
-  figure they prefer.
+- **System / service architecture**: components, data stores, boundaries,
+  interactions, and control/data flow.
+- **Algorithm / theory**: ordered steps, branches, loops, invariants, and proof
+  or dependency structure.
+- **Data / query pipeline**: inputs, transformations, intermediate forms,
+  execution strategy, and outputs.
+- **Protocol / interaction flow**: actors, messages, states, timing, and
+  feedback paths.
+- **Learning / inference architecture**: encoders, prompts, objectives,
+  trainable/frozen states, and evaluation when present.
+- **Hybrid / custom**: combine views when required to explain the contribution.
 
-If unsure, ask which composition matches the paper — do not force Type A.
+If the paper supports multiple valid views, select the one that best explains
+the main contribution and state the choice. Ask a focused question only when
+the missing detail blocks technical correctness.
 
 ---
 
@@ -221,10 +253,11 @@ Suggested paths:
 ## Workflow checklist
 
 1. **Collect** Method text + user refs + existing PPT; ignore bad demos.
-2. **Truth table** — inputs/outputs, stages, modules (train/freeze), actions,
-   losses/rewards, novelty (hero).
-3. **Compose** from Method + user refs (Type A/B/C/custom — no forced
-   layout); pastel shells; ≤1 hero + optional inset.
+2. **Truth table** — inputs/outputs, stages, components, actors, operations,
+   states, objectives/metrics, and the novel contribution.
+3. **Compose** from Method + user refs (system/algorithm/pipeline/protocol/
+   learning/custom — no forced layout); semantic colors; ≤1 hero + optional
+   inset.
 4. **Type** with the scale above; shorten copy to keep ≥10pt.
 5. **Math** with true subscripts in SVG and PPTX.
 6. **Chips** — generate only if needed; QA; place in reserved slots.
