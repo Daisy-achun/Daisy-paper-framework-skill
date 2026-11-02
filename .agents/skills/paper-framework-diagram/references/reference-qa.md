@@ -2,6 +2,13 @@
 
 Run this checklist before telling the user the figure is done.
 
+## Style routing
+- [ ] Look chosen from the **8 cores** via Method structure (AI self-select), not a fixed cream/Morandi binary
+- [ ] If ≥2 cores fit equally → **主动问**用户（2–3 个适配选项）后再画
+- [ ] Did **not** wait for the user to say「换风格」before selecting
+- [ ] `agent-panel` uses vertical peach Policy gold layout (not sparse L→R strip)
+- [ ] Opened the locked `LOOK.md` Design thinking + Prompt keywords before drawing
+
 ## Content
 - [ ] Modules / losses / numbers match Method (nothing invented)
 - [ ] Novel block appears once (peach hero); inset explains mechanism
@@ -23,11 +30,8 @@ Run this checklist before telling the user the figure is done.
 
 ## Assets
 - [ ] Chips are flowchart-sized, no baked-in text/watermark
-- [ ] Semantics match role (input / attn / ELA / residual / domain evidence)
-- [ ] No smile-face / emoji-people placeholders
-- [ ] Icons follow `icon-generation.md` (consistent 2D product style)
+- [ ] Semantics match role (input / attn / ELA / residual)
 - [ ] Failed generations rejected and redone
-- [ ] Style was confirmed with the user (or explicitly specified) before draw
 
 ## Deliverables
 - [ ] Native editable PPTX (not screenshot-only)

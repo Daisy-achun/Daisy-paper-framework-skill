@@ -1,6 +1,6 @@
 interface:
   display_name: "Paper Framework Diagram"
-  short_description: "Editable top-venue paper framework / pipeline figures"
+  short_description: "Editable publication-ready paper framework / pipeline figures"
   brand_color: "#5B7A9D"
   default_prompt: >-
     Use $paper-framework-diagram (quality gates) and
