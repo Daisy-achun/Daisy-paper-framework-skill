@@ -24,6 +24,18 @@ compact operator chips, two-tier horizontal workflow, soft academic shadow optio
 半透明阶段色带, 薄荷绿训练胶囊, 虚线分隔, 两层横流
 ```
 
+## Palette
+
+| Role | Fill | Stroke |
+|------|------|--------|
+| Stage-1 band | `#EAF2FB` | `#A8BFD4` |
+| Stage-2 band | `#F0EAF8` | `#D0C4E0` |
+| Stage-3 / deploy (optional) | `#E7F2E9` | `#8AABB0` |
+| Train capsule | `#D8F0D8` | `#5A9A5A` |
+| Operator / novel chip | `#F7D6C8` | `#C48B6A` |
+| Canvas | `#FFFFFF` | — |
+| Arrows / separators | — | `#4A6FA5` dashed OK |
+
 ## Forbidden
 
 - 色带颜色无语义随机彩虹  

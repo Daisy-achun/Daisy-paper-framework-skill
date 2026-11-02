@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Band-Routing Fig — morandi-pipeline (AI绘图指令.docx palette).
+"""Band-Routing Fig — looks/morandi-pipeline palette.
 
 network-rail × morandi-pipeline: white canvas, periwinkle #D0E0F0 blocks,
 peach #FAD7C5 special ops, mint/gray rails, thin black Manhattan arrows,
@@ -26,7 +26,7 @@ W, H = 1560, 900
 SLIDE_W_IN = 13.333
 PT_TO_SVG = W / (SLIDE_W_IN * 72)
 
-# Morandi from AI绘图指令.docx
+# looks/morandi-pipeline palette
 PERI = "#D0E0F0"
 PERI_S = "#90A4C0"
 PEACH = "#FAD7C5"

@@ -10,21 +10,19 @@
 
 ## 决策面：只认核心 8
 
-Agent **每篇 Method 只锁定 1 套** `composition × 核心 look`（换论文可换 look）。  
-近义 look 降为**别名**：落笔时可打开同族别名 `LOOK.md` 取细节。
+近义 look 降为**别名**：落笔时可打开同族别名 `LOOK.md` 取细节。  
+**谁选：** 默认 **AI 按 Method 结构自选**；多解时 **AI 主动问**（从下表筛 2–3 个适配项）；用户点名优先。
 
 | 核心 id | 一句话 | 同族别名（落笔细化） | 抓手（见 LOOK.md Palette） |
 |---------|--------|----------------------|------|
-| `morandi-pipeline` | **默认学术管线**：莫兰迪冰蓝/桃色扁平 L→R | `modular-pastel-stack`, `method-overview-flat` | `#D0E0F0` / `#FAD7C5` · 《AI绘图指令》 |
-| `agent-panel` | 奶油壳 + Tools 浮层 + 轨迹（**仅用户点名/附图是 Agent 壳时**） | `dual-agent-split`, `retrieval-augment` | cream `#FFF8E1` |
+| `morandi-pipeline` | L→R 莫兰迪冰蓝/桃色扁平轨 | `modular-pastel-stack`, `method-overview-flat` | `#D0E0F0` / `#FAD7C5` |
+| `agent-panel` | 奶油壳 + 竖 Policy + Tools + 轨迹 | `dual-agent-split`, `retrieval-augment` | cream `#FFF8EC` / `#FFF6E0` |
 | `rl-grpo-chain` | 组采样 / 奖励公式 / 样本奖励 | `sample-card-reward` | group cards, reward inset |
 | `stage-band-pastel` | 多 Stage 色带壳 | `sidebar-stage`, `curriculum-stack`, `stage-band` | tiered pastel shells |
 | `dual-modality-gradient` | 双塔汇合 + ❄/🔥 | `frozen-encoder-rail`, `encoder-lora-rail` | cool/warm towers |
 | `paradigm-compare` | 左右/多范式对比 | — | dashed divider, a vs b |
 | `benchmark-dense` | 构建&评测双面板 | — | nested QC panels |
 | `method-overview-flat` | 中央骨干兜底（少用） | `taxonomy-infographic`（仅真 taxonomy） | 优先并入 `morandi-pipeline` |
-
-**硬规则：** 用户未指定 Agent 奶油壳时，**优先 `morandi-pipeline`**（`references/AI绘图指令.md`），不要默认奶油 ATAR。
 
 可用 composition：`agent-loop` · `dual-stream` · `network-rail` · `two-stage-train`。  
 各 look 细则：`styles/looks/<id>/LOOK.md`。
@@ -33,10 +31,10 @@ Agent **每篇 Method 只锁定 1 套** `composition × 核心 look`（换论文
 
 ## 使用顺序
 
-1. 读 Method → 先归类 **图结构**，再看是否命中快捷信号  
-2. **锁定 1 套** composition × 核心 look  
-3. 一句话告知 → 打开 `LOOK.md` 注入提示词 → 绿幕抠图 → 绘制  
-4. **不要**列 A/B/C  
+1. 读 Method → 按 **图结构表** 映射到核心 look（可同时命中多个）  
+2. **唯一命中** → AI 自选 + 一句话告知 → 开 `LOOK.md` → 画  
+3. **多解** → AI **主动问**适配候选（勿只限奶油/莫兰迪；勿甩满 8 个无关项）  
+4. 用户事后要换 → 另存，不覆盖；`agent-panel` 金标准：`scripts/render_tool_aware_framework_fig.py`
 
 证据芯片按领域换（见 `SKILL.md` Domain evidence）。
 
@@ -61,10 +59,10 @@ Agent **每篇 Method 只锁定 1 套** `composition × 核心 look`（换论文
 
 | 快捷信号 | 锁定组合 |
 |----------|---------|
-| Agent+Tool+轨迹 | `agent-loop` × `agent-panel` |
+| Agent+Tool+轨迹（**Type A**） | `agent-loop` × `agent-panel`（奶油/蓝/紫三壳） |
 | SFT→组奖励（无控制环） | `two-stage-train` × `rl-grpo-chain` |
 | 对比/双塔/适配 | `dual-stream` × `dual-modality-gradient` |
-| 纯模块/Transformer | `network-rail` × `morandi-pipeline` |
+| 纯模块/Transformer（**Type B**） | `network-rail` × `morandi-pipeline` |
 | 多 Stage 流水线 | `network-rail` × `stage-band-pastel` |
 | RAG/证据推理 | `agent-loop` × `agent-panel`（落笔可开 `retrieval-augment`） |
 | 范式对比 | `dual-stream` × `paradigm-compare` |
@@ -72,7 +70,8 @@ Agent **每篇 Method 只锁定 1 套** `composition × 核心 look`（换论文
 
 双 Agent → 别名 `dual-agent-split`；样本卡主视觉 → `sample-card-reward`——**对外仍报核心 id**。
 
-多信号时：先定结构 composition；有 Tool/轨迹仍用 `agent-loop`×`agent-panel`（底栏可画短训练条）。
+多信号时：先定 composition；若 Tool 环与 GRPO 样本卡**同等重要** → **主动问**  
+`agent-panel` vs `rl-grpo-chain`（或其它命中项），不要擅自永远锁死其中一种。
 
 ---
 
@@ -80,5 +79,6 @@ Agent **每篇 Method 只锁定 1 套** `composition × 核心 look`（换论文
 
 - 学 `DESIGN_GRAMMAR.md` / `LOOK.md` 的**语法**；模块名必须来自**当前** Method。  
 - 非 LLM 图：**禁止**无中生有 Think-Call-Obs、Tool Bank、无关人脸样本。  
-- 决策面保持 **≤8 核心**；一篇 Method = 一套组合。  
-- 用户附图若存在，优先映射到最近核心。
+- 决策面保持 **≤8 核心**；落笔时一篇 Method = 一套组合（对比导出可多套并存）。  
+- 用户附图优先；否则 AI 自选或主动问适配子集。  
+- **禁止**把风格选择缩成「永远两种」或「等用户先说换风格」。

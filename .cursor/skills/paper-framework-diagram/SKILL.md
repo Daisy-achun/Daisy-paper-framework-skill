@@ -233,14 +233,20 @@ results.
 
 方案 = **1 套 composition + 核心 look**（决策面 **8 个核心**，其余为别名；见  
 [`styles/looks/CATALOG.md`](styles/looks/CATALOG.md)）。路由：  
-[`styles/router.md`](styles/router.md) 与 [`styles/DESIGN_GRAMMAR.md`](styles/DESIGN_GRAMMAR.md)。  
-**先按图结构锁定**（模块轨 / 双塔 / Stage / 控制环 / 训练奖励 / 对比 / 基准），大模型信号只是快捷入口；非 LLM 论文同样走结构表，只借语法不借模块名。  
-读 Method 后锁定一套、一句话告知，然后绘制；勿列 A/B/C。落笔可开同族别名 `LOOK.md` 细化。  
-风格真源：用户附图 → [`references/AI绘图指令.md`](references/AI绘图指令.md)（莫兰迪扁平管线，**默认**）→  
-`DESIGN_GRAMMAR.md` / `looks/*/LOOK.md`。  
-未点名 Agent 奶油壳时用 `morandi-pipeline`（`#D0E0F0` / `#FAD7C5`），**禁止**无故套奶油 ATAR。  
-八个核心 look **配色与壳型不同**；仓库不附参考 PNG。  
-画图前把所选 look 的 **Design thinking + Prompt keywords** 整段注入绘制指令。
+[`styles/router.md`](styles/router.md) 与 [`styles/DESIGN_GRAMMAR.md`](styles/DESIGN_GRAMMAR.md)。
+
+### 风格怎么定（优先序）
+
+1. **用户点名 / 附图「照这个」** → 跟用户。  
+2. **否则 AI 读 Method，按图结构自己选**（结构表 → 8 核心之一）；一句话告知后直接画。  
+   这是默认路径——**不要等用户说「换风格」才动**。  
+3. **结构命中 ≥2 个同样合理的核心 look** → **AI 主动问用户**，只列**本次 Method 适配的候选**  
+   （从 8 心里筛 2–3 个，带一句「为何适合」），等用户选完再画。  
+   **禁止**每次都只甩奶油 vs 莫兰迪；无关 look 不要塞进菜单。  
+4. 落笔前打开所选 `LOOK.md`，注入 Design thinking + Prompt keywords。
+
+粗分 Type A/B/C 见 [`styles/TYPE_RECIPES.md`](styles/TYPE_RECIPES.md)，只是快捷标签；**真正决策面是 8 核心 look**。  
+`agent-panel` 金标准版式见 `scripts/render_tool_aware_framework_fig.py`（竖 Policy，非横条冒充）。
 
 Method families（选构图时参考）：system / algorithm / data pipeline /
 protocol / learning / hybrid — **按结构归类，不按是否大模型归类**。
@@ -305,28 +311,31 @@ Suggested paths:
 - Wrong/misplaced GitHub demo grammar when user gave real refs
 - Invented modules / numbers not in Method
 - PPTX = pasted PNG only
-- Inventing a second “alternate style” option when the Method already maps to one scheme
+- Waiting for the user to say「换风格」才选 look（默认应由 AI 按 Method 自选或主动问）
+- Always offering only cream vs Morandi when other of the **8** cores fit better
+- Dumping all 8 looks as a blind menu unrelated to the Method
 - Smile-face / emoji people as scientific placeholders
 - Copying the previous paper’s layout with only labels swapped
 - Green-screen / white-box icons pasted into PPTX without 抠图
+- Replacing cream `agent-panel` gold layout with a sparse L→R strip and calling it the same style
 
 ---
 
-## Style lock (one scheme per Method)
+## Style selection (AI decides; ask only when ambiguous)
 
-After reading the Method (and any paper figures), **lock one**
-`composition × 核心 look` via [`styles/router.md`](styles/router.md) /
-[`styles/looks/CATALOG.md`](styles/looks/CATALOG.md):
+Via [`styles/router.md`](styles/router.md) / [`styles/looks/CATALOG.md`](styles/looks/CATALOG.md) — **8 cores**:
+`agent-panel` · `morandi-pipeline` · `rl-grpo-chain` · `stage-band-pastel` ·
+`dual-modality-gradient` · `paradigm-compare` · `benchmark-dense` · `method-overview-flat`.
 
-- User named a style or attached “copy this” → follow that.
-- Paper already has Fig.1/Fig.3 → prefer that grammar mapped onto the nearest core look.
-- Otherwise → Method 信号表的那一套；一句话告知后 **直接绘制**.
+| 情况 | 行为 |
+|------|------|
+| 用户点名 / 附图指定 | 跟用户 |
+| Method 结构**唯一**匹配 | AI **自选**该 `composition × look`，一句话告知，直接画 |
+| Method 结构**多解**（≥2 个核心都合理） | AI **主动问**：只列适配候选（2–3 个）+ 各一句理由，用户选后再画 |
+| 用户事后要换 / 对比 | 从 8 心里换一套合法组合；多套并存时文件名区分，勿覆盖 |
 
-**Do not** present A/B/C or wait for a letter. User can override mid-flight by naming another look.
-
-Never reuse the last project’s layout just because it is familiar — but if the
-locked look is `agent-panel`, follow that LOOK’s cream/Tools/SFT-GRPO **grammar**,
-not a sparse strip from another job.
+`agent-panel` 版式真源：竖向 peach Policy + 中间轨迹 + 右 Tool Bank + 蓝 SFT/紫 GRPO  
+（`scripts/render_tool_aware_framework_fig.py`）。**禁止**横条流水线冒充。
 
 ---
 

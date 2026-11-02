@@ -1,73 +1,56 @@
-# Look: `agent-panel`
+# Look: `agent-panel`（Type A · 奶油）
+
+**配方真源：** [`../TYPE_RECIPES.md`](../TYPE_RECIPES.md) + 金标准脚本  
+`scripts/render_tool_aware_framework_fig.py` / 用户 `figures/tool_aware_vlm_grpo_framework_editable.pptx`。  
+Method 有 Tool/轨迹控制环时，AI 通常自选本 look；若同时强匹配其它核心（如 `rl-grpo-chain`），应主动问用户，而非死锁。
 
 ## One-line vibe
 
-奶油黄推理主面板 + 蓝虚线 Think→Call→Observe 环 + 彩色标签轨迹时间线 + **右侧 Tools 浮层** + 底栏蓝 SFT / 紫 RL。
+奶油壳 `#FFF8EC`/`#FFF6E0` + **竖向**桃色 Policy 柱（Route/Call/Observe）+ 中间轨迹卡 + 右侧蓝 Tools + 底栏蓝 SFT `#EAF2FB` / 紫 GRPO `#F0EAF8`。禁止横条流水线冒充本 look。
 
-## Density（两种合法变体 · 勿混）
+## Density
 
-| 变体 | 何时用 | 长相 |
-|------|--------|------|
-| **dense（默认）** | 用户要 Tool Bank / 多轨迹 / 未要求少字 | 大奶油壳占上 60%；**Tool Bank 在壳内右侧浮层**；轨迹为带编号的竖卡+证据 chip；底栏 SFT\|GRPO |
-| **sparse** | 用户明确要求少字、主链 ①→⑤ | 仍用同一奶油/蓝/紫配色；Tool Bank **挂在所选路径下方**（in-flow），禁止改成灰白扁条无奶油壳 |
+| 变体 | 何时 | 长相 |
+|------|------|------|
+| **dense（默认）** | 用户附图是 ATAR/RoT 壳，或未要求少字 | Tools 在奶油壳**右侧浮层**；轨迹 1/2/3；底栏双卡 |
+| **sparse** | 用户明确少字 | 同色板；Tools in-flow；仍保留三色 region cards |
 
-**禁止：** 把 dense 压成稀疏横条却仍声称 `agent-panel`；也禁止无用户要求时丢掉奶油壳。  
-色板以本文件 Palette 为准；用户当次附图优先。
-
-## Design thinking（设计思路提示词）
+## Design thinking
 
 ```text
-First draw the runtime agent loop as the hero cream panel; nest a dashed blue
-Think → Call Tool → Observation cycle; put a floating Tools UI on the right
-(search, crop/zoom, tool library counts). Below the loop, a horizontal trajectory
-timeline with colored tags and real image evidence crops. Foot the figure with
-two training stages (SFT blue-grey, RL lavender) as secondary cards — never let
-training steal the hero. Keep JSON final-answer chip at the end of the timeline.
-先画运行时Agent奶油黄主壳与蓝虚线推理环；右侧Tools浮层；环下轨迹时间线必须有真实crop与彩色标签；
-训练底栏缩小为蓝/紫两卡；最终JSON答案芯片收束。
+Type A framework card: cream inference shell is the hero. Peach Policy block with
+Route / Call tool / Observe chips. Blue Tool Bank float on the right with snowflake.
+Numbered trajectory cards with evidence chips. Foot with blue SFT prefer-cards and
+lavender GRPO outcome cards + peach reward formula. Arrows #4A6FA5. White canvas.
+Type A：奶油推理壳主视觉；桃色Policy；右侧蓝Tools；编号轨迹；蓝SFT+紫GRPO底栏。
 ```
 
-## Prompt keywords（风格提示词）
+## Prompt keywords
 
 ```text
-publication agent framework figure, cream yellow inference panel soft shadow,
-blue dashed Think Call Observe loop, floating Tools toolbox panel UI,
-trajectory timeline colored XML tags Think grounding tool_call Observation,
-photo evidence crops heatmaps, token color legend text/tool/image,
-pastel blue SFT footer, lavender RL footer with reward cards,
-robot agent icon matted from green screen, no text overlap
-淡黄Agent主面板, Tools浮层, 轨迹时间线, 蓝紫训练底栏, 真实证据crop
+Type A framework overview, cream region card #FFF6E0, peach policy #F7D6C8,
+blue tools and SFT #EAF2FB, lavender GRPO #F0EAF8, Route Call Observe chips,
+trajectory timeline numbered steps, JSON path log, thin #4A6FA5 arrows,
+publication agent figure, soft card shadow optional
+奶油推理壳, 桃色Policy, 蓝Tools与SFT, 紫GRPO, 编号轨迹, 细蓝灰箭
 ```
 
-## Palette
+## Palette（硬色 · 勿改）
 
 | Role | Fill | Stroke |
 |------|------|--------|
-| Inference shell | `#FFF4C3` / `#FFF8E1` | `#E0C86A` |
-| Loop dashed | — | `#64B5F6` |
-| SFT stage | `#E3F2FD` | `#64B5F6` |
-| RL stage | `#EDE7F6` | `#9575CD` |
-| Tools float | `#BBDEFB` | `#1976D2` |
-| Tag Think / Act / Obs | blue / pink / yellow | |
-
-## Type
-
-Sans；轨迹内关键词加粗；JSON/伪代码等宽。
-
-## Nodes & shells
-
-三大圆角面板轻阴影；环用虚线；时间线用竖虚线分隔单元格。
-
-## Icons
-
-Robot / magnifier / toolbox；绿幕生成后抠图；证据用真实照片。
-
-## Connectors
-
-实线顺序箭；双箭头表迭代；虚线分组。
+| Inference cream shell | `#FFF8EC` or `#FFF6E0` | `#E0D2B8` |
+| Policy / novel | `#F7D6C8` / `#FAD7C5` | `#C48B6A` |
+| Tools / SFT blue | `#EAF2FB` | `#A8BFD4` / `#5B7A9D` |
+| GRPO lavender | `#F0EAF8` | `#D0C4E0` |
+| Positive / go_high | `#D8F0D8` | `#5A9A5A` |
+| Processing chips | `#D6E6F5` | `#5B7A9D` |
+| Arrows | — | `#4A6FA5` |
+| Canvas | `#FFFFFF` | — |
 
 ## Forbidden
 
-- 做成纯 CLIP 双塔  
-- 只有空环没有轨迹 chip  
-- 绿幕残留
+- 改成莫兰迪白底横条（那是 Type B）  
+- Policy 用紫色大块代替桃色  
+- 丢掉奶油壳 / 蓝紫底栏三色分区  
+- 无轨迹、无 Tools 浮层的空环  

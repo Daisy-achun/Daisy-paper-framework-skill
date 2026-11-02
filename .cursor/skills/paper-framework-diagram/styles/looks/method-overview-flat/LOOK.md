@@ -25,6 +25,18 @@ thin black arrows, handwritten-friendly sans labels optional, white canvas
 扁平方法总览, 中央LLM, 多路输入, 侧挂模块, 🔥⚙❄图例
 ```
 
+## Palette
+
+| Role | Fill | Stroke |
+|------|------|--------|
+| Central backbone / LLM | `#D6E6F5` | `#5B7A9D` |
+| Input / token rail | `#EAF2FB` | `#A8BFD4` |
+| Side module (SAM / detector) | `#FAD7C5` | `#C48B6A` |
+| Output / head | `#D8F0D8` | `#5A9A5A` |
+| Canvas | `#FFFFFF` | — |
+| Arrows | — | `#455A64` thin |
+| Prefer aliasing into | `morandi-pipeline` when flattening further | — |
+
 ## Forbidden
 
 - 无中生有的 Tools 时间线  

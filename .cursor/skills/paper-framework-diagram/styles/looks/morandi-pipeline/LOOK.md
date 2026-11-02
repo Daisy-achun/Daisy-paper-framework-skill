@@ -1,7 +1,5 @@
 # Look: `morandi-pipeline`
 
-**真源：** [`../../references/AI绘图指令.md`](../../references/AI绘图指令.md)（用户《AI绘图指令》docx）。
-
 ## One-line vibe
 
 扁平 2D、莫兰迪粉彩、白底、L→R 主轨 + 虚线 zoom inset；处理块冰蓝、特殊模块桃鮭、骨干薄荷/浅灰。
