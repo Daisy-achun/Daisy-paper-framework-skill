@@ -23,8 +23,11 @@ Run this checklist before telling the user the figure is done.
 
 ## Assets
 - [ ] Chips are flowchart-sized, no baked-in text/watermark
-- [ ] Semantics match role (input / attn / ELA / residual)
+- [ ] Semantics match role (input / attn / ELA / residual / domain evidence)
+- [ ] No smile-face / emoji-people placeholders
+- [ ] Icons follow `icon-generation.md` (consistent 2D product style)
 - [ ] Failed generations rejected and redone
+- [ ] Style was confirmed with the user (or explicitly specified) before draw
 
 ## Deliverables
 - [ ] Native editable PPTX (not screenshot-only)

@@ -247,23 +247,91 @@ Suggested paths:
 - Wrong/misplaced GitHub demo grammar when user gave real refs
 - Invented modules / numbers not in Method
 - PPTX = pasted PNG only
+- Drawing before style confirmation when the user did not specify a look
+- Smile-face / emoji people as scientific placeholders
+- Copying the previous paper’s layout with only labels swapped
+
+---
+
+## Style confirmation (mandatory before drawing)
+
+**Do not jump straight to a final figure.** After reading the Method (and any
+paper figures), present **2–4 style options** and wait for the user to pick
+one—unless they already named a style or attached a figure as “copy this.”
+
+Each option must differ in **composition and visual language**, not only
+palette. Always include at least:
+
+| Option type | When it fits |
+|-------------|--------------|
+| **Paper-faithful** | Paper already has a Fig.1/Fig.3 — recreate that grammar (icons, stage split, sample cards) |
+| **Alternate composition** | Another valid view (rail / dual-stream / protocol / hybrid) that is clearly different |
+| **Optional polish path** | Same composition as paper-faithful but denser chips / cleaner type for slide or poster |
+
+State briefly: what differs, which Method parts are emphasized, and which refs
+drive the look. **Only after the user chooses** build assets and export.
+
+Never reuse the last project’s layout (e.g. agent-loop + Tool Bank + twin
+SFT/GRPO cards) just because it is familiar.
+
+---
+
+## Icon & chip generation spec
+
+Placeholders must look like **publication figure assets**, not toy drawings.
+
+### Forbidden
+- Stick smile faces / emoji-head “people” as model or data stand-ins
+- Flat yellow emoji as human evaluation
+- Random stock clutter, watermarks, UI chrome, baked-in technical labels
+- Reusing the same peach pastel card wall across unrelated papers
+
+### Preferred evidence chips
+- **Real crops** from the paper PDF / user assets when available
+- Else **generated** domain chips: face/scene crops, attention/ELA maps,
+  draft/verify grids, document snippets — photoreal or clean scientific
+  illustration; labels stay **outside** the image
+
+### Icons (process / actor glyphs)
+When the figure needs icons (model, human annotation, reward, tools):
+
+1. Style target: clean **2D product illustration** — soft gradient, light
+   shadow, readable at 48–96 px (see user `icon_examples` boards when
+   provided).
+2. One concept per icon; consistent stroke weight and corner radius across
+   the set.
+3. Palette roles: tech/logic = blue; human/annotation = warm orange/coral;
+   success/accept = green; reject/error = red; novel module = one stronger
+   accent.
+4. Naming: `NN_role_snake_case.png` (e.g. `01_base_model.png`,
+   `05_human_annotation.png`).
+5. Generate a small **icon sheet**, visual-QA, reject ugly/off-brief icons,
+   then embed.
+6. Prefer SVG/PNG icons with transparent or white ground; no tiny illegible
+   text inside the glyph.
+
+If generation quality is poor, fall back to **paper crops + typography**
+rather than shipping smile faces.
 
 ---
 
 ## Workflow checklist
 
-1. **Collect** Method text + user refs + existing PPT; ignore bad demos.
+1. **Collect** Method text + paper figures + user refs; ignore bad demos.
 2. **Truth table** — inputs/outputs, stages, components, actors, operations,
    states, objectives/metrics, and the novel contribution.
-3. **Compose** from Method + user refs (system/algorithm/pipeline/protocol/
+3. **Style options** — present 2–4 options (paper-faithful + alternatives);
+   **wait for user choice** unless already specified.
+4. **Compose** from Method + chosen style (system/algorithm/pipeline/protocol/
    learning/custom — no forced layout); semantic colors; ≤1 hero + optional
    inset.
-4. **Type** with the scale above; shorten copy to keep ≥10pt.
-5. **Math** with true subscripts in SVG and PPTX.
-6. **Chips** — generate only if needed; QA; place in reserved slots.
-7. **Layout QA** — no overlap / no overflow / no truncation at 100% zoom.
-8. **Export** SVG + PNG + native PPTX; reopen PPTX to confirm editability.
-9. **Deliver** caption + assumptions + ref list + any GUI limitations.
+5. **Type** with the scale above; shorten copy to keep ≥10pt.
+6. **Math** with true subscripts in SVG and PPTX.
+7. **Assets** — paper crops and/or generated chips/icons per the spec; QA;
+   reserved slots only.
+8. **Layout QA** — no overlap / no overflow / no truncation at 100% zoom.
+9. **Export** SVG + PNG + native PPTX; reopen PPTX to confirm editability.
+10. **Deliver** caption + assumptions + ref list + chosen style + GUI limits.
 
 ## Implementation hints (Cursor)
 
