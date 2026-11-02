@@ -18,11 +18,11 @@
 
 | 核心 | 何时用 |
 |------|--------|
-| `modular-pastel-stack` | 模块轨、Nx（**非 LLM 默认常客**） |
+| `morandi-pipeline` | **默认**：扁平莫兰迪学术管线（《AI绘图指令》） |
 | `stage-band-pastel` | 多 Stage 色带 |
 | `dual-modality-gradient` | 双塔汇合 |
 | `paradigm-compare` | a vs b |
-| `agent-panel` | 控制环 / 工具 / 轨迹 / RAG |
+| `agent-panel` | **仅**用户点名/附图为奶油 Agent 壳时 |
 | `rl-grpo-chain` | 组采样、奖励公式（无控制环时） |
 | `benchmark-dense` | 基准构建（非结果表） |
 | `method-overview-flat` | 结构不清时的兜底 |

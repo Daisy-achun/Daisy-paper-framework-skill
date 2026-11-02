@@ -15,14 +15,16 @@ Agent **每篇 Method 只锁定 1 套** `composition × 核心 look`（换论文
 
 | 核心 id | 一句话 | 同族别名（落笔细化） | 抓手（见 LOOK.md Palette） |
 |---------|--------|----------------------|------|
-| `agent-panel` | 奶油壳 + Tools 浮层 + 轨迹 | `dual-agent-split`, `retrieval-augment` | cream `#FFF8E1` · Tools 蓝浮层 |
+| `morandi-pipeline` | **默认学术管线**：莫兰迪冰蓝/桃色扁平 L→R | `modular-pastel-stack`, `method-overview-flat` | `#D0E0F0` / `#FAD7C5` · 《AI绘图指令》 |
+| `agent-panel` | 奶油壳 + Tools 浮层 + 轨迹（**仅用户点名/附图是 Agent 壳时**） | `dual-agent-split`, `retrieval-augment` | cream `#FFF8E1` |
 | `rl-grpo-chain` | 组采样 / 奖励公式 / 样本奖励 | `sample-card-reward` | group cards, reward inset |
 | `stage-band-pastel` | 多 Stage 色带壳 | `sidebar-stage`, `curriculum-stack`, `stage-band` | tiered pastel shells |
 | `dual-modality-gradient` | 双塔汇合 + ❄/🔥 | `frozen-encoder-rail`, `encoder-lora-rail` | cool/warm towers |
-| `modular-pastel-stack` | 功能色模块 + Nx / 残差 | `method-overview-flat`, `compact-column` | pastel ops, backbone |
 | `paradigm-compare` | 左右/多范式对比 | — | dashed divider, a vs b |
 | `benchmark-dense` | 构建&评测双面板 | — | nested QC panels |
-| `method-overview-flat` | 中央骨干兜底 | `taxonomy-infographic`（仅真 taxonomy） | central hub |
+| `method-overview-flat` | 中央骨干兜底（少用） | `taxonomy-infographic`（仅真 taxonomy） | 优先并入 `morandi-pipeline` |
+
+**硬规则：** 用户未指定 Agent 奶油壳时，**优先 `morandi-pipeline`**（`references/AI绘图指令.md`），不要默认奶油 ATAR。
 
 可用 composition：`agent-loop` · `dual-stream` · `network-rail` · `two-stage-train`。  
 各 look 细则：`styles/looks/<id>/LOOK.md`。
@@ -46,7 +48,7 @@ Agent **每篇 Method 只锁定 1 套** `composition × 核心 look`（换论文
 
 | 图结构（Method 长什么样） | 锁定组合 | 典型方向举例 |
 |---------------------------|---------|--------------|
-| L→R 模块轨、编码器堆、Nx 残差块 | `network-rail` × `modular-pastel-stack` | 编译器管线、经典网络、微服务链路 |
+| L→R 模块轨、编码器堆、Nx 残差块 | `network-rail` × `morandi-pipeline` | 编译器管线、经典网络、微服务链路 |
 | 两路并行再汇合 | `dual-stream` × `dual-modality-gradient` | 双模态、控制-感知、在线-离线 |
 | 明确 Stage1/2/3 色带 | `network-rail` × `stage-band-pastel` | 多阶段系统、课程学习、分治协议 |
 | 控制环 + 工具/API/检索/执行器 | `agent-loop` × `agent-panel` | Agent、DB playbook、机器人 skill 环 |
@@ -62,7 +64,7 @@ Agent **每篇 Method 只锁定 1 套** `composition × 核心 look`（换论文
 | Agent+Tool+轨迹 | `agent-loop` × `agent-panel` |
 | SFT→组奖励（无控制环） | `two-stage-train` × `rl-grpo-chain` |
 | 对比/双塔/适配 | `dual-stream` × `dual-modality-gradient` |
-| 纯模块/Transformer | `network-rail` × `modular-pastel-stack` |
+| 纯模块/Transformer | `network-rail` × `morandi-pipeline` |
 | 多 Stage 流水线 | `network-rail` × `stage-band-pastel` |
 | RAG/证据推理 | `agent-loop` × `agent-panel`（落笔可开 `retrieval-augment`） |
 | 范式对比 | `dual-stream` × `paradigm-compare` |

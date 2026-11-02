@@ -236,8 +236,10 @@ results.
 [`styles/router.md`](styles/router.md) 与 [`styles/DESIGN_GRAMMAR.md`](styles/DESIGN_GRAMMAR.md)。  
 **先按图结构锁定**（模块轨 / 双塔 / Stage / 控制环 / 训练奖励 / 对比 / 基准），大模型信号只是快捷入口；非 LLM 论文同样走结构表，只借语法不借模块名。  
 读 Method 后锁定一套、一句话告知，然后绘制；勿列 A/B/C。落笔可开同族别名 `LOOK.md` 细化。  
-风格真源：用户附图 → `DESIGN_GRAMMAR.md` / `looks/*/LOOK.md`（文字色板）。  
-八个核心 look **配色与壳型不同**；禁止永远复用同一灰白横条。仓库不附参考 PNG。  
+风格真源：用户附图 → [`references/AI绘图指令.md`](references/AI绘图指令.md)（莫兰迪扁平管线，**默认**）→  
+`DESIGN_GRAMMAR.md` / `looks/*/LOOK.md`。  
+未点名 Agent 奶油壳时用 `morandi-pipeline`（`#D0E0F0` / `#FAD7C5`），**禁止**无故套奶油 ATAR。  
+八个核心 look **配色与壳型不同**；仓库不附参考 PNG。  
 画图前把所选 look 的 **Design thinking + Prompt keywords** 整段注入绘制指令。
 
 Method families（选构图时参考）：system / algorithm / data pipeline /
