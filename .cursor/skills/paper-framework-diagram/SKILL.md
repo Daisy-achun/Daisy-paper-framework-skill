@@ -171,10 +171,14 @@ Hard QA before delivery:
   borders, not heavy gray slabs
 - [ ] **Flowchart readability** — numbered steps (①②③ / Step 1·2·3) with visible
   connectors between them; reader can tell order at a glance
-- [ ] **Tool Bank / side panels in-flow** — if tools are only used on some paths,
-  draw a call arrow from that path (e.g. `go_low` / `call_tool`) into the Tool Bank;
-  do not leave an orphan side column with no “when used” cue
-- [ ] **Prefer sparse labels** — cut prose; enlarge type; avoid wall-of-text cards
+- [ ] **Tool Bank placement matches density** — **dense `agent-panel`:** Tools as a
+  float **inside** the cream shell (right), with Route/Call/Observe cue; **sparse:**
+  Tool Bank under the path that calls it with an explicit arrow. Never a disconnected
+  orphan with no “when used” cue
+- [ ] **Prefer sparse labels, not sparse layouts** — cut prose; enlarge type; do **not**
+  collapse a cream dense `agent-panel` into a flat RoT strip unless the user asked
+- [ ] **Match locked look + swatch** — open `styles/refs_real/swatches/` for that look
+  before drawing; different looks must read as different palettes/shells
 - [ ] **Tighten empty space** — large vacant regions inside shells are banned; either
   shrink the shell or fill with meaningful modules (not sparse floating cards)
 - [ ] Visually inspect densest panels at **100% zoom** after export
@@ -232,7 +236,8 @@ results.
 [`styles/router.md`](styles/router.md) 与 [`styles/DESIGN_GRAMMAR.md`](styles/DESIGN_GRAMMAR.md)。  
 **先按图结构锁定**（模块轨 / 双塔 / Stage / 控制环 / 训练奖励 / 对比 / 基准），大模型信号只是快捷入口；非 LLM 论文同样走结构表，只借语法不借模块名。  
 读 Method 后锁定一套、一句话告知，然后绘制；勿列 A/B/C。落笔可开同族别名 `LOOK.md` 细化。  
-风格真源是用户附图 + `DESIGN_GRAMMAR.md` / `looks/*/LOOK.md`（见 `styles/refs_real/README.md`）。  
+风格真源：用户附图 → 对应 look 的 `styles/refs_real/swatches/*.png` → `DESIGN_GRAMMAR.md` /
+`looks/*/LOOK.md`。八个核心 look **配色与壳型不同**；禁止永远复用同一灰白横条。  
 画图前把所选 look 的 **Design thinking + Prompt keywords** 整段注入绘制指令。
 
 Method families（选构图时参考）：system / algorithm / data pipeline /
@@ -317,8 +322,9 @@ After reading the Method (and any paper figures), **lock one**
 
 **Do not** present A/B/C or wait for a letter. User can override mid-flight by naming another look.
 
-Never reuse the last project’s layout (e.g. agent-loop + Tool Bank + twin
-SFT/GRPO cards) just because it is familiar.
+Never reuse the last project’s layout just because it is familiar — but if the
+locked look is `agent-panel`, do reuse that cream/Tools/SFT-GRPO **grammar**
+(see swatch), not the previous paper’s sparse strip.
 
 ---
 

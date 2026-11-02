@@ -1,9 +1,19 @@
 # Look: `agent-panel`
 
+**Swatch:** [`../refs_real/swatches/agent_cream_panel.png`](../refs_real/swatches/agent_cream_panel.png) — 画前必看。
 
 ## One-line vibe
 
-奶油黄推理主面板 + 蓝虚线 Think→Call→Observe 环 + 彩色标签轨迹时间线 + 右侧 Tools 浮层 + 底栏蓝 SFT / 紫 RL。
+奶油黄推理主面板 + 蓝虚线 Think→Call→Observe 环 + 彩色标签轨迹时间线 + **右侧 Tools 浮层** + 底栏蓝 SFT / 紫 RL。
+
+## Density（两种合法变体 · 勿混）
+
+| 变体 | 何时用 | 长相 |
+|------|--------|------|
+| **dense（默认）** | 用户要 Tool Bank / 多轨迹 / 像 cream 示意 | 大奶油壳占上 60%；**Tool Bank 在壳内右侧浮层**；轨迹为带编号的竖卡+证据 chip；底栏 SFT\|GRPO |
+| **sparse** | 用户明确要求少字、主链 ①→⑤ | 仍用同一奶油/蓝/紫配色；Tool Bank **挂在所选路径下方**（in-flow），禁止改成灰白扁条无奶油壳 |
+
+**禁止：** 把 dense 参考压成稀疏横条骨架却仍声称 `agent-panel`；也禁止无用户要求时丢掉奶油壳改全白 RoT 条。
 
 ## Design thinking（设计思路提示词）
 
