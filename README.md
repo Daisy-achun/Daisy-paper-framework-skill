@@ -1,8 +1,27 @@
 # Daisy Paper Framework Skill
 
-把计算机科学论文的 Method、算法、系统描述、公式和参考图，整理成技术语义准确、适合论文排版的
-framework / pipeline / architecture / system figure。覆盖系统与软件、算法与理论、数据库、网络、
-安全、分布式系统、HCI、AI/ML/CV 等方向。优先产出可编辑 PPTX，必要时再提供 SVG、PDF 和高分辨率 PNG/TIFF。
+**把论文 Method 画成可投稿的 Fig.1** —— 面向 Cursor / Claude Code / Codex 的
+[Agent Skill](https://agentskills.io/)。
+
+从计算机科学论文的 Method、算法、系统描述、公式和用户附图出发，生成技术语义准确、
+适合双栏排版的 framework / pipeline / architecture / system 图。覆盖系统与软件、
+算法与理论、数据库、网络、安全、分布式、HCI、AI/ML/CV 等方向。
+
+### 这个 Skill 做什么
+
+| 能力 | 说明 |
+|------|------|
+| **忠于 Method** | 不臆造模块、损失、数据集或数字 |
+| **结构选风格** | 按图结构从 **8 个核心 look** 自选（Agent 壳、莫兰迪管线、GRPO、双塔、Stage 色带等）；多解时主动问你 |
+| **排版可读** | 字号硬下限、真下标公式、芯片不挡字 |
+| **可编辑交付** | 同源 SVG + 高分辨率 PNG + **原生可编辑 PPTX**（不是整页截图） |
+| **一份技能多端装** | 改 `skills/` 一处，同步到 Cursor / Claude / Codex |
+
+### GitHub About（可直接粘贴）
+
+- **Description：**  
+  `Agent Skill for publication-ready CS paper Fig.1: Method-faithful framework/pipeline diagrams, 8 style looks auto-picked from structure, editable SVG+PPTX. Works in Cursor / Claude Code / Codex.`
+- **Topics：** `agent-skills` · `cursor` · `claude-code` · `codex` · `paper-figures` · `scientific-visualization` · `svg` · `pptx` · `machine-learning` · `computer-science`
 
 ## 设计原则：一份技能，多端安装
 
