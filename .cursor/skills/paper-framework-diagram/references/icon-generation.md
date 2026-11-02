@@ -1,7 +1,7 @@
 # Icon & chip generation (paper figures)
 
 Use with `paper-framework-diagram`. Goal: assets that survive zoom on a
-conference Fig.1 — not emoji placeholders.
+publication Fig.1 — not emoji placeholders.
 
 ## Before generating
 
