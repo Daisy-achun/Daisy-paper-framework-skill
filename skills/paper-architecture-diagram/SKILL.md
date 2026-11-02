@@ -1,5 +1,5 @@
 ---
-name: cv-paper-architecture-diagram
+name: paper-architecture-diagram
 description: >-
   Create or refine publication-ready computer-science paper framework,
   system, pipeline, algorithm, and method diagrams. Use with a paper Method,
@@ -28,9 +28,9 @@ generator is unavailable, use a deterministic SVG/PDF/PPTX path when possible
 and report which deliverables could not be produced. Resolve all links in this
 skill relative to its own `references/` directory.
 
-The legacy skill name remains `cv-paper-architecture-diagram` for compatibility,
-but the scope covers computer-science research broadly, not only computer
-vision. Turn a paper method into a technically faithful, publication-ready figure. The
+Formerly named `paper-architecture-diagram`. Scope covers computer-science
+research broadly, not only computer vision. Turn a paper method into a
+technically faithful, publication-ready figure. The
 default deliverable is an editable `.pptx` plus a vector `.pdf` and a
 high-resolution raster export. Use the existing SVG generator only as a
 fallback or as a way to prototype a difficult composition; do not flatten the
