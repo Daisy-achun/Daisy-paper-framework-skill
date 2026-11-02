@@ -1,10 +1,10 @@
 # Look catalog
 
 **必读：** [`../DESIGN_GRAMMAR.md`](../DESIGN_GRAMMAR.md)（共享语法 + 设计思路/风格提示词）  
-**附图：** 用户当次附图优先；另有匿名色板示意 [`../refs_real/swatches/`](../refs_real/swatches/)（见 `../refs_real/README.md`）。
+**附图：** 仅 **用户当次** 提供的图；仓库不附风格 PNG（见 `../refs_real/README.md`）。
 
 > **先看图结构，再看领域词。** 非 LLM 走「结构优先」。  
-> **多 look 多配色：** 八个核心气质不同；禁止把所有 Method 都画成同一种灰白横条。Agent 类默认看 `swatches/agent_cream_panel.png`。
+> **多 look 多配色：** 打开对应 `LOOK.md` 的 Palette；八个核心气质不同，禁止所有 Method 同一种灰白横条。
 
 ---
 
@@ -13,16 +13,16 @@
 Agent **每篇 Method 只锁定 1 套** `composition × 核心 look`（换论文可换 look）。  
 近义 look 降为**别名**：落笔时可打开同族别名 `LOOK.md` 取细节。
 
-| 核心 id | 一句话 | 同族别名（落笔细化） | 抓手 / swatch |
+| 核心 id | 一句话 | 同族别名（落笔细化） | 抓手（见 LOOK.md Palette） |
 |---------|--------|----------------------|------|
-| `agent-panel` | 奶油壳 + Tools 浮层 + 轨迹 | `dual-agent-split`, `retrieval-augment` | cream · `swatches/agent_cream_panel.png` |
-| `rl-grpo-chain` | 组采样 / 奖励公式 / 样本奖励 | `sample-card-reward` | `swatches/sample_card_reward.png` |
-| `stage-band-pastel` | 多 Stage 色带壳 | `sidebar-stage`, `curriculum-stack`, `stage-band` | `swatches/stage_pastel.png` / `sidebar_stage.png` |
-| `dual-modality-gradient` | 双塔汇合 + ❄/🔥 | `frozen-encoder-rail`, `encoder-lora-rail` | `swatches/dual_modality.png` |
+| `agent-panel` | 奶油壳 + Tools 浮层 + 轨迹 | `dual-agent-split`, `retrieval-augment` | cream `#FFF8E1` · Tools 蓝浮层 |
+| `rl-grpo-chain` | 组采样 / 奖励公式 / 样本奖励 | `sample-card-reward` | group cards, reward inset |
+| `stage-band-pastel` | 多 Stage 色带壳 | `sidebar-stage`, `curriculum-stack`, `stage-band` | tiered pastel shells |
+| `dual-modality-gradient` | 双塔汇合 + ❄/🔥 | `frozen-encoder-rail`, `encoder-lora-rail` | cool/warm towers |
 | `modular-pastel-stack` | 功能色模块 + Nx / 残差 | `method-overview-flat`, `compact-column` | pastel ops, backbone |
 | `paradigm-compare` | 左右/多范式对比 | — | dashed divider, a vs b |
-| `benchmark-dense` | 构建&评测双面板 | — | `swatches/benchmark_dense.png` |
-| `method-overview-flat` | 中央骨干兜底 | `taxonomy-infographic`（仅真 taxonomy） | central hub, flat pastel |
+| `benchmark-dense` | 构建&评测双面板 | — | nested QC panels |
+| `method-overview-flat` | 中央骨干兜底 | `taxonomy-infographic`（仅真 taxonomy） | central hub |
 
 可用 composition：`agent-loop` · `dual-stream` · `network-rail` · `two-stage-train`。  
 各 look 细则：`styles/looks/<id>/LOOK.md`。

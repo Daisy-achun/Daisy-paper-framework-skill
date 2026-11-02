@@ -23,8 +23,7 @@
 |------|------|
 | [`DESIGN_GRAMMAR.md`](DESIGN_GRAMMAR.md) | 共享设计语法与提示词 |
 | [`looks/CATALOG.md`](looks/CATALOG.md) | 核心 8 look + Method→单套组合 |
-| [`refs_real/swatches/`](refs_real/swatches/) | 匿名多 look 色板示意（必看对应 swatch） |
-| [`refs_real/README.md`](refs_real/README.md) | swatch 说明；第三方裁切勿提交 |
+| [`refs_real/README.md`](refs_real/README.md) | 不存放参考 PNG；用 LOOK 文字色板 + 用户附图 |
 | 用户附件 | 当次风格真源 |
 
 ## 新增 look

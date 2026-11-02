@@ -11,7 +11,8 @@ Thumbs.db
 .pytest_cache/
 .mypy_cache/
 
-# Private third-party paper crops — do not re-commit
-.cursor/skills/paper-framework-diagram/styles/refs_real/zotero_*/
+# Do not commit paper crops or style swatch PNGs into the skill
+.cursor/skills/paper-framework-diagram/styles/refs_real/**
+!.cursor/skills/paper-framework-diagram/styles/refs_real/README.md
 references/zotero_framework_figs/
-# Anonymous swatches under refs_real/swatches/ ARE allowed to commit
+figures/refs_real/
