@@ -2,7 +2,7 @@
 
 **轴：构图 only。** 默认观感 `looks/sample-card-iclr`；备选 `stage-band-pastel`。
 
-**Canonical ref:** [`refs_real/04_samplecard_veritas.png`](../../refs_real/04_samplecard_veritas.png) / Tan et al. ICLR 2026 Fig.3。
+**Canonical ref (name only, figure not shipped):** Veritas-style two-stage + sample cards（如 ICLR 类 Fig.3 语法）。
 
 ## Composition
 

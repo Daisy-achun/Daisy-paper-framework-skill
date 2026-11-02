@@ -1,6 +1,6 @@
 # Look: `sidebar-stage`
 
-**Canonical ref:** `…/top__X2-DFD_A_framework_for_explainable_and_extendable_deepfake_detection__p02.png`  
+**Canonical ref (name only):** X2-DFD-style colored dashed Stage shells  
 **Also:** UniShield 顶栏阶段感；PRPO 底部分段色条
 
 ## One-line vibe

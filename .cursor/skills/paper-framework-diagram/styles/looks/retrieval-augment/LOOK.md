@@ -1,6 +1,6 @@
 # Look: `retrieval-augment`
 
-**Canonical ref:** `…/top__VRAG-DFD_Verifiable_retrieval-augmentation…__p05.png`
+**Canonical ref (name only):** VRAG-DFD-style retrieval + evidence wall
 
 ## One-line vibe
 

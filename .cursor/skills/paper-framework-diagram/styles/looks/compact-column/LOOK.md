@@ -1,6 +1,6 @@
 # Look: `compact-column`
 
-**Canonical ref:** `…/other__Towards_Explainable_Fake_Image_Detection…__p02.png`
+**Canonical ref (name only):** Towards Explainable Fake Image Detection（对话/模块网格语法）
 
 ## One-line vibe
 

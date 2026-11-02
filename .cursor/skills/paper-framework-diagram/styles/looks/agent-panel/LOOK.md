@@ -1,6 +1,6 @@
 # Look: `agent-panel`
 
-**Canonical ref:** `styles/refs_real/zotero_framework_only/other__Agentic_Tool-Augmented_Reasoning_for_Explainable_Image_Forgery_Detecti__p03.png`  
+**Canonical ref (name only, figure not shipped):** Agentic Tool-Augmented Reasoning (ATAR-style cream agent panel)  
 **Also study:** UniShield（双 Agent 变体 → 更偏 `dual-agent-split`）
 
 ## One-line vibe

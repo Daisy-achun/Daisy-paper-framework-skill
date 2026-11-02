@@ -10,3 +10,9 @@ Thumbs.db
 *.log
 .pytest_cache/
 .mypy_cache/
+
+# Private third-party paper crops — do not re-commit
+.cursor/skills/paper-framework-diagram/styles/refs_real/zotero_*/
+.cursor/skills/paper-framework-diagram/styles/refs_real/*.png
+.cursor/skills/paper-framework-diagram/styles/refs_real/*.jpg
+references/zotero_framework_figs/

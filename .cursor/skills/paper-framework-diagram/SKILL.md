@@ -230,9 +230,9 @@ results.
 方案 = **1 套 composition + 核心 look**（决策面 **8 个核心**，其余为别名；见  
 [`styles/looks/CATALOG.md`](styles/looks/CATALOG.md)）。路由：  
 [`styles/router.md`](styles/router.md) 与 [`styles/CORPUS_LEARNED.md`](styles/CORPUS_LEARNED.md)。  
-**先按图结构锁定**（模块轨 / 双塔 / Stage / 控制环 / 训练奖励 / 对比 / 基准），大模型信号只是快捷入口；语料虽偏 VLM，非 LLM 论文同样走结构表，只借语法不借模块名。  
+**先按图结构锁定**（模块轨 / 双塔 / Stage / 控制环 / 训练奖励 / 对比 / 基准），大模型信号只是快捷入口；非 LLM 论文同样走结构表，只借语法不借模块名。  
 读 Method 后锁定一套、一句话告知，然后绘制；勿列 A/B/C。落笔可开同族别名 `LOOK.md` 细化。  
-Zotero 精选语料（每篇 1 张框架裁切，当前 41）：`styles/refs_real/zotero_framework_only/`。  
+公开包**不附带**第三方论文裁切图；风格真源是用户附图 + `CORPUS_LEARNED.md` / `looks/*/LOOK.md` 文字语法（见 `styles/refs_real/README.md`）。  
 画图前把所选 look 的 **Design thinking + Prompt keywords** 整段注入绘制指令。
 
 Method families（选构图时参考）：system / algorithm / data pipeline /

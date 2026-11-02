@@ -17,17 +17,15 @@
 3. 打开 `looks/<id>/LOOK.md`，注入 **Design thinking + Prompt keywords**（只借语法）  
 4. 一句话告知后直接画；SVG/PNG/PPTX 同源  
 
-## 语料（用户精选）
+## 语料说明
 
 | 路径 | 说明 |
 |------|------|
-| [`refs_real/zotero_framework_only/`](refs_real/zotero_framework_only/) | **41** 张框架裁切（删后同步） |
-| `refs_real/01…06_*.png` | 手工精选补充 |
-| [`CORPUS_LEARNED.md`](CORPUS_LEARNED.md) | 风格簇 + 设计思路/风格提示词 |
-| [`looks/CATALOG.md`](looks/CATALOG.md) | look 表 + Method→组合 |
+| [`CORPUS_LEARNED.md`](CORPUS_LEARNED.md) | 文字化设计语法（公开） |
+| [`looks/CATALOG.md`](looks/CATALOG.md) | 核心 8 look + Method→单套组合 |
+| [`refs_real/README.md`](refs_real/README.md) | **不附带**第三方论文裁切；请用用户附图 |
+| 用户附件 / 会话中的 Fig | 当次风格真源 |
 
-工程源目录：`references/zotero_framework_figs/framework_only/`
+## 新增 look
 
-## 新增 pack
-
-复制 `looks/_template`；写清 Design thinking、Prompt keywords、色板、禁止项、canonical 语料文件名。
+复制 `looks/_template`；写清 Design thinking、Prompt keywords、色板、禁止项；**Canonical** 用论文名/Fig 号即可，勿提交他人 PDF 裁切图。

@@ -1,6 +1,6 @@
 # Look: `dual-agent-split`
 
-**Canonical ref:** `…/other__UniShield_An_adaptive_multi-agent_framework…__p03.png`
+**Canonical ref (name only):** UniShield-style dual-agent + toolbox tabs
 
 ## One-line vibe
 

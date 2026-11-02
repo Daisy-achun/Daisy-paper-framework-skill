@@ -9,8 +9,10 @@ Strategy per PDF:
 """
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
+import os
 import re
 import sqlite3
 import unicodedata
@@ -19,9 +21,10 @@ from pathlib import Path
 
 import fitz  # PyMuPDF
 
-ZOTERO_DB = Path("/Users/bytedance/Zotero/zotero.sqlite")
-STORAGE = Path("/Users/bytedance/Zotero/storage")
-OUT = Path("/Users/bytedance/Downloads/论文流程图测试/references/zotero_framework_figs")
+# Maintainer-only helper. Defaults via env; never hardcode personal paths.
+ZOTERO_DB = Path(os.environ.get("ZOTERO_DB", Path.home() / "Zotero" / "zotero.sqlite"))
+STORAGE = Path(os.environ.get("ZOTERO_STORAGE", Path.home() / "Zotero" / "storage"))
+OUT = Path(os.environ.get("ZOTERO_FIG_OUT", "references/zotero_framework_figs"))
 DPI = 250
 MAX_PAGES_SCAN = 12
 MAX_FIGS_PER_PAPER = 3

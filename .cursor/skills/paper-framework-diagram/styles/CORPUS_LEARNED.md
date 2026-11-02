@@ -1,7 +1,7 @@
-# 从用户精选语料学到的设计语法（41 张）
+# 从精选框架图反推的设计语法（文字蒸馏）
 
-语料：`styles/refs_real/zotero_framework_only/`（与 `references/zotero_framework_figs/framework_only/` 同步）。  
-用户已删掉不符合要求的裁切；**只以现存 PNG 为真源**。画任意 Method 时：先读本文件共享语法，再按 Method 信号选 `CATALOG.md` 里的 look，套用对应 **设计思路提示词 + 风格提示词**。
+公开包**不附带**原始论文裁切 PNG（版权）。本文件是已蒸馏的共享语法与提示词。  
+画任意 Method 时：先读本文件，再按 `CATALOG.md`「结构优先」锁定 look，套用对应 **设计思路提示词 + 风格提示词**；用户当次附图优先于本文举例。
 
 ---
 

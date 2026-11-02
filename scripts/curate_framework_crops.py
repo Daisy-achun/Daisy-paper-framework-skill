@@ -9,8 +9,10 @@ Rules:
 """
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
+import os
 import re
 import sqlite3
 import unicodedata
@@ -19,10 +21,14 @@ from pathlib import Path
 
 import fitz
 
-ZOTERO_DB = Path("/Users/bytedance/Zotero/zotero.sqlite")
-STORAGE = Path("/Users/bytedance/Zotero/storage")
+# Maintainer-only helper. Defaults via env; never hardcode personal paths.
+ZOTERO_DB = Path(os.environ.get("ZOTERO_DB", Path.home() / "Zotero" / "zotero.sqlite"))
+STORAGE = Path(os.environ.get("ZOTERO_STORAGE", Path.home() / "Zotero" / "storage"))
 OUT = Path(
-    "/Users/bytedance/Downloads/论文流程图测试/references/zotero_framework_figs/framework_only"
+    os.environ.get(
+        "ZOTERO_FIG_OUT",
+        "references/zotero_framework_figs/framework_only",
+    )
 )
 DPI = 300
 MAX_SCAN = 14

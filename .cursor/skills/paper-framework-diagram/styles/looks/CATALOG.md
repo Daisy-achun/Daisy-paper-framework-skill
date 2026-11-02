@@ -1,9 +1,9 @@
-# Look catalog（用户精选 41 张框架图反推）
+# Look catalog（设计语法反推 · 公开包无裁切图）
 
 **必读：** [`../CORPUS_LEARNED.md`](../CORPUS_LEARNED.md)（共享语法 + 设计思路/风格提示词）  
-**语料：** `styles/refs_real/zotero_framework_only/`（41 PNG，扁平）
+**附图：** 仅使用**用户当次**提供的论文图；仓库内不附第三方 Fig 裁切（见 `../refs_real/README.md`）。
 
-> **语料偏差：** 现有 41 张以 VLM / Agent / deepfake 为多，但不等于 skill 只服务大模型。  
+> **举例偏差：** 文字举例偏 VLM / Agent，但不等于 skill 只服务大模型。  
 > **先看图结构，再看领域词。** 非 LLM 论文走下方「结构优先」表；大模型信号只是快捷入口。
 
 ---
@@ -78,7 +78,7 @@ Agent **每篇 Method 只锁定 1 套** `composition × 核心 look`。
 
 ## 质量门
 
-- 只用现存 41 张学**语法**（色板、壳、箭头、字号）；模块名必须来自**当前** Method。  
+- 学 `CORPUS_LEARNED.md` / `LOOK.md` 的**语法**（色板、壳、箭头、字号）；模块名必须来自**当前** Method。  
 - 非 LLM 图：**禁止**无中生有地加 Think-Call-Obs、Tool Bank、🔥LoRA、人脸 deepfake 样本。  
 - 决策面保持 **≤8 核心**；一篇 Method = 一套组合。  
-- 用户附图 / 领域论文 Fig.1 若存在，优先把它的结构映射到最近核心，而不是硬套语料里的 VLM 壳。
+- 用户附图 / 领域论文 Fig.1 若存在，优先把它的结构映射到最近核心，而不是硬套 VLM 壳。
