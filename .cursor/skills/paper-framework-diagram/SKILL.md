@@ -3,12 +3,12 @@ name: paper-framework-diagram
 description: >-
   Draw publication-ready computer-science paper framework, pipeline, system,
   and method figures (论文流程图 / Fig.1 / method diagram). Use for any request to draw,
-  redraw, polish, or export such figures. Enforces top-venue visual grammar
-  from real top-venue refs: large readable type, no text/image overlap, true
-  math subscripts, accurate flowchart chips, editable PPTX — not low-quality
-  demos or flattened screenshots. Composition follows the Method and the
-  user's refs; do not force any single paper's layout (e.g. ATAR). Do not use
-  for decorative infographics or generic slide styling without a paper method.
+  redraw, polish, or export such figures. Enforces clear visual grammar: large
+  readable type, no text/image overlap, true math subscripts, accurate
+  flowchart chips, editable PPTX — not low-quality demos or flattened
+  screenshots. Composition follows the Method and the user's refs; do not force
+  any single paper's layout. Do not use for decorative infographics or generic
+  slide styling without a paper method.
 ---
 
 # Computer-science paper framework / pipeline diagram
@@ -34,7 +34,7 @@ Also follow this skill when another architecture-diagram skill is present;
 4. **True math** — `R_task` style ASCII is banned for symbols; use real subscripts.
 5. **Editable deliverable** — native PPTX shapes + SVG vector; never “PPTX =
    one pasted PNG” as the master.
-6. **Learn from the user’s real top-venue refs**, not misplaced GitHub demos.
+6. **Learn from the user’s real paper refs**, not misplaced GitHub demos.
 
 ## Host portability
 
@@ -71,9 +71,9 @@ layout template to copy for every paper.
 
 ---
 
-## Why top-venue figures look good (shared grammar)
+## Why clear method figures look good (shared grammar)
 
-Apply all of these; they are the common advantages of the user’s refs:
+Apply all of these; they are the common advantages of strong user refs:
 
 1. **Clear type hierarchy** — Fig title ≫ panel title ≫ module title ≫ body.
    Dense 7–8pt walls are banned.
@@ -229,10 +229,10 @@ results.
 
 方案 = **1 套 composition + 核心 look**（决策面 **8 个核心**，其余为别名；见  
 [`styles/looks/CATALOG.md`](styles/looks/CATALOG.md)）。路由：  
-[`styles/router.md`](styles/router.md) 与 [`styles/CORPUS_LEARNED.md`](styles/CORPUS_LEARNED.md)。  
+[`styles/router.md`](styles/router.md) 与 [`styles/DESIGN_GRAMMAR.md`](styles/DESIGN_GRAMMAR.md)。  
 **先按图结构锁定**（模块轨 / 双塔 / Stage / 控制环 / 训练奖励 / 对比 / 基准），大模型信号只是快捷入口；非 LLM 论文同样走结构表，只借语法不借模块名。  
 读 Method 后锁定一套、一句话告知，然后绘制；勿列 A/B/C。落笔可开同族别名 `LOOK.md` 细化。  
-公开包**不附带**第三方论文裁切图；风格真源是用户附图 + `CORPUS_LEARNED.md` / `looks/*/LOOK.md` 文字语法（见 `styles/refs_real/README.md`）。  
+风格真源是用户附图 + `DESIGN_GRAMMAR.md` / `looks/*/LOOK.md`（见 `styles/refs_real/README.md`）。  
 画图前把所选 look 的 **Design thinking + Prompt keywords** 整段注入绘制指令。
 
 Method families（选构图时参考）：system / algorithm / data pipeline /

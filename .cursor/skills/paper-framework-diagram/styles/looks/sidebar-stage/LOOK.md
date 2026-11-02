@@ -1,7 +1,5 @@
 # Look: `sidebar-stage`
 
-**Canonical ref (name only):** X2-DFD-style colored dashed Stage shells  
-**Also:** UniShield 顶栏阶段感；PRPO 底部分段色条
 
 ## One-line vibe
 
@@ -14,7 +12,7 @@ Give each stage a thick dashed border in its own hue and a matching bold title.
 Inside: lighter solid cards for operators. Connect stages with wide
 semi-transparent chevron arrows. Keep icons sparse (clipboard, doc, fire).
 If Method has vertical stage tabs on the left, place colored pills there; else
-horizontal shells are enough (X2-DFD).
+horizontal shells are enough.
 每阶段独立色相厚虚线壳+同色标题；内部更浅实心模块；阶段间宽软箭头过渡；
 图标克制；可选用左侧竖向Stage色签。
 ```

@@ -1,6 +1,5 @@
 # Look: `benchmark-dense`
 
-**Canonical refs:** `TriDF`, `PRPO`（确认真是构建/评测**框架**而非结果表）
 
 ## One-line vibe
 

@@ -11,4 +11,4 @@ L→R 模块轨 + 右侧 novel dashed inset（如 speculative decoding / MoE）�
 ## Forbidden
 
 轨迹墙、Tool Bank 侧栏（除非 Method 真有）；  
-默认套 cream ATAR 色板（那是 `agent-panel` look，不是本构图的宿命）。
+默认套 cream `agent-panel` 色板（那是 look，不是本构图的宿命）。

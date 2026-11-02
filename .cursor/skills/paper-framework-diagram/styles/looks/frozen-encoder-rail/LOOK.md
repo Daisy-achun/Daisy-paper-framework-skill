@@ -1,6 +1,5 @@
 # Look: `frozen-encoder-rail`
 
-**Canonical refs:** `C2P-CLIP`, `HAMLET-FFD`, `SAFE` image/text rails
 
 ## One-line vibe
 
@@ -12,7 +11,7 @@
 Draw the frozen backbone as a long rail of vertical bars or a tall rounded block
 with snowflakes. Attach a small peach LoRA or fire-marked head. Put train vs
 infer as separate dashed boxes if both exist. Side inset only for novel module
-internals (HAMLET-style), not for repeating the whole rail.
+internals, not for repeating the whole rail.
 冻结骨干画成竖条轨或高圆角块+❄；旁挂小桃LoRA/🔥头；训练/推理分虚线盒；
 仅新颖模块做右侧inset。
 ```

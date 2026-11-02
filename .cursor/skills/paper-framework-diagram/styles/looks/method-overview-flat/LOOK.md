@@ -1,6 +1,5 @@
 # Look: `method-overview-flat`
 
-**Canonical refs:** `Fakeshield`, `ASAP` 主轨（无特定 Agent/GRPO 语法时的兜底）
 
 ## One-line vibe
 

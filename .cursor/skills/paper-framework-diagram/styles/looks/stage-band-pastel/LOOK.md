@@ -1,6 +1,5 @@
 # Look: `stage-band-pastel`
 
-**Canonical refs:** `Veritas` 灰壳色带、`AvatarShield` 训练分区、`MIRAGE` 训练橙带
 
 ## One-line vibe
 
@@ -12,9 +11,9 @@
 Paint wide translucent pastel bands for Stage-1 / Stage-2. Inside bands, place
 compact train capsules (mint+fire) and light operator chips. Keep band titles
 left-aligned. Use this when stages matter more than sample-card density; if
-samples dominate, prefer `sample-card-iclr`.
+samples dominate, prefer `sample-card-reward`.
 用宽半透明pastel色带标Stage；带内薄荷绿训练胶囊+小模块；阶段标题左对齐；
-若样本卡更重要则改用sample-card-iclr。
+若样本卡更重要则改用sample-card-reward。
 ```
 
 ## Prompt keywords

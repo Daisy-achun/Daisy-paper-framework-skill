@@ -33,7 +33,7 @@ OUT = Path(
 DPI = 300
 MAX_SCAN = 14
 
-TOP_VENUE_RE = re.compile(
+VENUE_HINT_RE = re.compile(
     r"CVPR|ICCV|ECCV|NeurIPS|NIPS|ICLR|ICML|AAAI|ACM\s*MM|Multimedia|"
     r"WACV|BMVC|TPAMI|TIFS|Nature|ACL|EMNLP|NAACL",
     re.I,
@@ -387,7 +387,7 @@ def process(p: Paper) -> dict | None:
             "error": f"neg_caption:{text[:80]}",
         }
 
-    venue_tag = "top" if TOP_VENUE_RE.search(p.venue) or TOP_VENUE_RE.search(p.title) else "other"
+    venue_tag = "top" if VENUE_HINT_RE.search(p.venue) or VENUE_HINT_RE.search(p.title) else "other"
     fname = f"{venue_tag}__{slug(p.title)}__p{i+1:02d}.png"
     out_path = OUT / fname
     render_clip(doc[i], crop, out_path)
@@ -417,7 +417,7 @@ def main():
     papers = load_papers()
     papers.sort(
         key=lambda p: (
-            0 if TOP_VENUE_RE.search(p.venue or "") or TOP_VENUE_RE.search(p.title) else 1,
+            0 if VENUE_HINT_RE.search(p.venue or "") or VENUE_HINT_RE.search(p.title) else 1,
             p.title.lower(),
         )
     )

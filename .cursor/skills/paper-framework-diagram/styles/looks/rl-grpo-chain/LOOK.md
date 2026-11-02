@@ -1,10 +1,5 @@
 # Look: `rl-grpo-chain`
 
-**Canonical refs:**  
-- `…/other__GoT-R1_…__p04.png`  
-- `…/other__Perception-R1_…__p04.png`  
-- `…/top__MIRAGE_…__p04.png`（训练段）  
-- `…/top__ReAlign_…__p05.png` panel (a)
 
 ## One-line vibe
 
@@ -13,14 +8,13 @@
 ## Design thinking
 
 ```text
-Left: generation / rollout through MLLM with token squares. Center-right: group
+Left: generation / rollout through the model with token squares. Center-right: group
 of answer cards o1..oG as the largest visual mass. Far right or inset: reward
-terms and GRPO update with dashed loop back to the policy model. Keep SFT as a
-thin warm-start strip only. Optional: coral/lavender minimal token style
-(Perception-R1) OR peach MLLM + frozen reward snowflake (GoT-R1) OR pastel
-training band inside a larger paradigm figure (MIRAGE).
-左生成/rollout+token方块；中右把o1…oG组卡片画最大；奖励与GRPO虚线回环；
-SFT只留短条；可选极简珊瑚token风或peach MLLM+❄奖励模型。
+terms and group-relative update with dashed loop back to the policy. Keep SFT as a
+thin warm-start strip only. Optional: coral/lavender minimal token style OR peach
+model block + frozen reward snowflake OR pastel training band inside a larger figure.
+左生成/rollout+token方块；中右把o1…oG组卡片画最大；奖励虚线回环；
+SFT只留短条；可选极简珊瑚token风或peach模型块+❄奖励模型。
 ```
 
 ## Prompt keywords

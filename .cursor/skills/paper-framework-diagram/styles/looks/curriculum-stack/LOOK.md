@@ -1,6 +1,5 @@
 # Look: `curriculum-stack`
 
-**Canonical refs:** `SAFE` 动态/静态课程、`Break_visual-linguistic` Shallow|Deep
 
 ## One-line vibe
 

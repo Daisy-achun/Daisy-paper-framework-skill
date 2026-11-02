@@ -1,7 +1,5 @@
 # Look: `agent-panel`
 
-**Canonical ref (name only, figure not shipped):** Agentic Tool-Augmented Reasoning (ATAR-style cream agent panel)  
-**Also study:** UniShield（双 Agent 变体 → 更偏 `dual-agent-split`）
 
 ## One-line vibe
 

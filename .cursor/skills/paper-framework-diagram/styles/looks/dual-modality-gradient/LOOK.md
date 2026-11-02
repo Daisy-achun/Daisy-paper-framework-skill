@@ -1,9 +1,5 @@
 # Look: `dual-modality-gradient`
 
-**Canonical refs:**  
-- `…/top__SAFE_Semantic-_and_frequency-enhanced_curriculum…__p04.png`  
-- `…/top__Break_visual-linguistic_asymmetry…__p08.png`  
-- `…/other__C2P-CLIP_…__p05.png`
 
 ## One-line vibe
 
@@ -16,9 +12,9 @@ Lock modality colors: Text = cool blue/lavender + snowflakes; Vision = warm
 orange/gold + fire/LoRA. Draw encoders as vertical bar stacks. Put L_clip or
 contrastive loss as a dashed bridge between towers; classification oval at the
 end of the image stream. Optional vertical dashed split Shallow|Deep with small
-adapter bridges (MFA) on fire. Keep real face thumbnails on the vision side.
+adapter bridges on fire. Keep domain evidence thumbnails on the vision side.
 模态色锁死：Text冷蓝❄，Vision暖橙🔥LoRA；编码器画竖条；对比损失做两塔间虚线桥；
-可选浅/深层虚线分隔与小Adapter桥；视觉侧放真人脸缩略图。
+可选浅/深层虚线分隔与小Adapter桥；视觉侧放领域证据缩略图。
 ```
 
 ## Prompt keywords

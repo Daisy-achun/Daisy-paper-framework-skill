@@ -1,9 +1,5 @@
 # Look: `modular-pastel-stack`
 
-**Canonical refs:**  
-- `…/other__Attention_is_all_you_need__p03.png`  
-- `…/other__BLIP_Bootstrapping_language-image_pre-training…__p02.png`  
-- `…/other__ASAP_…__p03.png`（主轨+inset）
 
 ## One-line vibe
 
@@ -16,7 +12,7 @@ Assign one pastel fill per operator family (attention peach, FFN blue, norm
 yellow, embed pink) and reuse that mapping everywhere. Wrap repeated stacks in
 a light-gray Nx rounded shell. Draw residual skips as smooth curved arrows into
 Add&Norm. Prefer bottom-up dual columns (encoder|decoder) or horizontal multi
-towers (BLIP). Put matrix/heatmap math in a right dashed inset, not in the main
+towers. Put matrix/heatmap math in a right dashed inset, not in the main
 rail. Thin black strokes, almost no drop shadow.
 同类算子同色复用；重复层用Nx浅灰圆角壳；残差画平滑弯箭进Add&Norm；
 双柱或多竖塔；热力/矩阵细节进右侧虚线inset；细黑描边少阴影。

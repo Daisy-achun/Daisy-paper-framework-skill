@@ -1,6 +1,5 @@
 # Look pack: `<id>`
 
-**Canonical ref:** paper name + Fig.N（**不要**提交第三方裁切 PNG）
 
 ## One-line vibe
 

@@ -1,6 +1,5 @@
 # Look: `dual-agent-split`
 
-**Canonical ref (name only):** UniShield-style dual-agent + toolbox tabs
 
 ## One-line vibe
 

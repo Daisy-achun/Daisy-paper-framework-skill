@@ -1,6 +1,5 @@
 # Look: `paradigm-compare`
 
-**Canonical refs:** `Locate-then-examine`, `MIRAGE` 顶部范式带
 
 ## One-line vibe
 
@@ -11,10 +10,10 @@
 ```text
 Use a dashed vertical divider. Left = multi-turn proposed method with action
 chips and crops; Right = one-turn baseline. Or stack pastel bands: paradigms
-(green), training (peach), inference (blue) like MIRAGE. Mark failure modes in
+(green), training (peach), inference (blue) optional. Mark failure modes in
 red text sparingly. Keep both sides sharing the same input thumbnail for fair
 compare.
-竖虚线对开：左多轮提出法+动作芯片+crop，右单轮基线；或MIRAGE式绿/桃/蓝三色带；
+竖虚线对开：左多轮提出法+动作芯片+crop，右单轮基线；或绿/桃/蓝三色带；
 两侧共用同一输入缩略图。
 ```
 

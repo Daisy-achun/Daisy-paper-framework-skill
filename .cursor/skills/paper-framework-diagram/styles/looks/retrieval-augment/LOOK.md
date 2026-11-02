@@ -1,6 +1,5 @@
 # Look: `retrieval-augment`
 
-**Canonical ref (name only):** VRAG-DFD-style retrieval + evidence wall
 
 ## One-line vibe
 

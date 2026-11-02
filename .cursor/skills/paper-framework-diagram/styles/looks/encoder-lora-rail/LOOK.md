@@ -1,6 +1,5 @@
 # Look: `encoder-lora-rail`
 
-**Canonical refs:** `C2P-CLIP` (a)(b)(c)、`ReAlign` (c)(d)
 
 ## One-line vibe
 
@@ -11,7 +10,7 @@
 ```text
 Panelize the story: (a) data/caption prep, (b) concept injection / contrastive
 align with frozen text + LoRA image, (c) slim inference. Put a dashed legend for
-🔥❄⌛ and visual/text token squares (ReAlign style). Handwriting-like sans is OK
+🔥❄⌛ and visual/text token squares. Handwriting-like sans is OK
 if kept readable.
 分栏讲(a)数据 (b)注入/对齐 (c)推理；图例定义🔥❄⌛与黄绿token方块。
 ```

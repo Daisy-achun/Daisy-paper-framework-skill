@@ -29,7 +29,7 @@ DPI = 250
 MAX_PAGES_SCAN = 12
 MAX_FIGS_PER_PAPER = 3
 
-TOP_VENUE_RE = re.compile(
+VENUE_HINT_RE = re.compile(
     r"CVPR|ICCV|ECCV|NeurIPS|NIPS|ICLR|ICML|AAAI|ACM\s*MM|Multimedia|"
     r"ICLR|WACV|BMVC|TPAMI|TIFS|Nature|ICLR|Findings|Workshop",
     re.I,
@@ -217,7 +217,7 @@ def export_large_images(doc: fitz.Document, page_index: int, out_dir: Path, stem
 
 
 def process_paper(p: Paper, out_root: Path) -> dict:
-    venue_tag = "top" if TOP_VENUE_RE.search(p.venue) or TOP_VENUE_RE.search(p.title) else "other"
+    venue_tag = "top" if VENUE_HINT_RE.search(p.venue) or VENUE_HINT_RE.search(p.title) else "other"
     folder = out_root / f"{venue_tag}_{slug(p.title)}"
     folder.mkdir(parents=True, exist_ok=True)
 
@@ -298,7 +298,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     papers = load_papers()
     # Prefer top-venue first, then rest; cap if huge
-    papers.sort(key=lambda p: (0 if TOP_VENUE_RE.search(p.venue or "") or TOP_VENUE_RE.search(p.title) else 1, p.title.lower()))
+    papers.sort(key=lambda p: (0 if VENUE_HINT_RE.search(p.venue or "") or VENUE_HINT_RE.search(p.title) else 1, p.title.lower()))
     print(f"papers with PDFs: {len(papers)}")
 
     catalog = []
