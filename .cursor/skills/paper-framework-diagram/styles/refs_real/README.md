@@ -1,11 +1,11 @@
 # refs_real
 
-本目录**不存放**任何论文 Fig 裁切或风格示意 PNG。
+本目录**不包含**第三方论文图裁切。
 
-风格只来自：
+Agent 应依赖：
 
-1. **用户当次**附上的图 / Method  
-2. `DESIGN_GRAMMAR.md` 与 `looks/*/LOOK.md` 里的**文字**色板与提示词  
+1. 用户当次附上的图 / Method 文本  
+2. `DESIGN_GRAMMAR.md`、`looks/*/LOOK.md` 中的文字设计语法  
 3. `compositions/*/STYLE.md` 构图骨架  
 
-本地私货参考图勿提交（见仓库根 `.gitignore`）。
+本地若有仅供个人使用的参考图，请留在本机且**勿提交**（见仓库根 `.gitignore`）。

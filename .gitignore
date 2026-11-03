@@ -11,8 +11,11 @@ Thumbs.db
 .pytest_cache/
 .mypy_cache/
 
-# Do not commit paper crops or style swatch PNGs into the skill
-.cursor/skills/paper-framework-diagram/styles/refs_real/**
-!.cursor/skills/paper-framework-diagram/styles/refs_real/README.md
+# Private third-party paper crops — do not re-commit
+.cursor/skills/paper-framework-diagram/styles/refs_real/zotero_*/
+.cursor/skills/paper-framework-diagram/styles/refs_real/*.png
+.cursor/skills/paper-framework-diagram/styles/refs_real/*.jpg
 references/zotero_framework_figs/
-figures/refs_real/
+
+# Paper page crops — keep local only
+figures/atar/refs/

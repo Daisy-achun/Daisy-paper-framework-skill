@@ -2,23 +2,8 @@
 
 先读 [`DESIGN_GRAMMAR.md`](DESIGN_GRAMMAR.md) 与 [`looks/CATALOG.md`](looks/CATALOG.md)。
 
-## 决策流程（务实 · 先抄后选）
-
-```text
-读 Method / 附图
-    │
-    ├─ 本仓库有金标准示例（PROJECT_EXAMPLES.md）且 Method 同类
-    │     → 直接复制脚本/PPT 版式，只换标签与芯片（默认路径）
-    │
-    ├─ 用户已点名 / 「照这张图」 → 跟用户
-    │
-    ├─ 无可用母版且结构唯一命中 1 个核心 look → 自选后画
-    │
-    └─ 无母版且多解 → 主动问 2–3 个适配候选后再画
-```
-
-**路由顺序：项目示例照抄 → 用户指定 → 图结构表。**  
-有 `tool_aware_*` / `atar_*` 母版时，**禁止**为「走 8 look 流程」而重造布局。
+读完 Method / 用户附图后，**锁定 1 套** `composition + 核心 look`，简述后直接绘制。  
+**路由顺序：图结构 → 快捷信号（可选）→ 用户指定。**
 
 ## 构图 packs（`compositions/`）
 
@@ -29,35 +14,25 @@
 | `agent-loop` | 控制环 + Tool 浮层 + 轨迹 | 任意「决策→调用→观察」环 |
 | `two-stage-train` | 两阶段训练 + 样本/奖励侧栏 | 监督→强化学习叙事 |
 
-## 观感 packs（核心 8 · 完整决策面）
+## 观感 packs（核心 8）
 
-| 核心 | 何时用（AI 按 Method 判断） |
-|------|------|
-| `agent-panel` | 控制环 + Tool/轨迹 +（常有）SFT/GRPO 底栏 |
-| `morandi-pipeline` | L→R 模块/网络/系统轨，无 Agent 环 |
-| `rl-grpo-chain` | 组采样 / 奖励公式为主（无 Tool 环） |
-| `stage-band-pastel` | 明确多 Stage 色带叙事 |
-| `dual-modality-gradient` | 双塔 / 双模态汇合 + ❄/🔥 |
-| `paradigm-compare` | 左基线 vs 右本文 / 多范式 |
-| `benchmark-dense` | 数据集/基准**构建**双面板 |
-| `method-overview-flat` | 结构暂不清时的兜底（少用） |
+| 核心 | 何时用 |
+|------|--------|
+| `modular-pastel-stack` | 模块轨、Nx（**非 LLM 默认常客**） |
+| `stage-band-pastel` | 多 Stage 色带 |
+| `dual-modality-gradient` | 双塔汇合 |
+| `paradigm-compare` | a vs b |
+| `agent-panel` | 控制环 / 工具 / 轨迹 / RAG |
+| `rl-grpo-chain` | 组采样、奖励公式（无控制环时） |
+| `benchmark-dense` | 基准构建（非结果表） |
+| `method-overview-flat` | 结构不清时的兜底 |
 
-结构 → 组合表见 [`looks/CATALOG.md`](looks/CATALOG.md)。粗分 Type 见 [`TYPE_RECIPES.md`](TYPE_RECIPES.md)。
+## 输出格式（必须）
 
-## 输出格式
-
-**唯一匹配（自选后）：**
 ```text
 选用风格：compositions/<x> + looks/<core-y>
-— 依据：Method 结构「…」→ 命中该 look；开始绘制。
+— 结构：…；设计思路：…；参考：用户附图或 LOOK.md 关键词
+（开始绘制；若要换风格请直接说。）
 ```
 
-**多解（主动问，示例）：**
-```text
-这篇 Method 有两种合适画法，你更想要哪一种？
-1) agent-loop × agent-panel — 有 Tool 调用与轨迹，奶油壳更贴 Agent 叙事
-2) two-stage-train × rl-grpo-chain — 若更想突出 GRPO 奖励与样本卡
-（也可指定其他核心 look；定了我再画。）
-```
-
-用户事后要换：换一套合法组合并另存，勿覆盖已交付文件。
+**不要**再列 A/B/C。

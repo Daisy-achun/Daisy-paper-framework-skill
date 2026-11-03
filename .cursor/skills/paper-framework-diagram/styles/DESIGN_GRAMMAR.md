@@ -8,9 +8,9 @@
 
 | 维度 | 规律 |
 |------|------|
-| 背景 | **纯白 `#FFFFFF`**；**不用**深色底、紫光晕、渐变大海报 |
-| 容器 | 扁圆角矩形；**虚线** = zoom/分组；**实线** = 算子；默认扁平无重阴影 |
-| 色板（`morandi-pipeline`） | 处理块 `#D0E0F0`；特殊/注意力 `#FAD7C5`；骨干薄荷/浅灰；见 `looks/morandi-pipeline/LOOK.md` |
+| 背景 | 纯白或极浅灰；**不用**深色底、紫光晕、渐变大海报 |
+| 容器 | 大圆角矩形；**虚线描边** = 阶段壳 / 逻辑分组；**实线** = 可执行模块 |
+| 色板 | 低饱和 pastel；一阶段一色（绿/蓝/橙/紫）；同一语义跨图一致 |
 | 状态符号 | 🔥 可训 / ❄ 冻结 / ⚙ 适配；**右上角或图例虚线框只出现一次** |
 | 证据 | 领域相关的输入/中间结果缩略图；短轨迹标签；✓✗；token 色块（若 Method 需要） |
 | 公式 | 真下标 \(L_{clip}, o_G\)；奖励框用虚线大 inset，不挤进正文箭头 |
@@ -161,7 +161,7 @@ payload pills, ROI thumbnail strip, fusion summary beige card, monospaced snippe
 
 | 若 Method **结构**是… | 锁定核心 look | 配 composition |
 |----------------------|---------------|----------------|
-| L→R 模块 / Nx / 管线 | `morandi-pipeline` | `network-rail` |
+| L→R 模块 / Nx / 管线 | `modular-pastel-stack` | `network-rail` |
 | 双路汇合 | `dual-modality-gradient` | `dual-stream` |
 | 多 Stage 色带 | `stage-band-pastel` | `network-rail` |
 | 控制环 + 工具/API | `agent-panel` | `agent-loop` |

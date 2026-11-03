@@ -26,18 +26,6 @@ baseline vs proposed, magnifier crop callouts
 左右范式对比, 虚线分隔, 动作芯片, token紫块, 可选三色带
 ```
 
-## Palette
-
-| Role | Fill | Stroke |
-|------|------|--------|
-| Proposed / left | `#EAF2FB` | `#5B7A9D` |
-| Baseline / right | `#F5F5F5` | `#B0BEC5` |
-| Action chip | `#D6E6F5` | `#5B7A9D` |
-| Token square | `#E8D5F2` | `#9B7EAE` |
-| Failure callout | `#FDECEC` | `#C47A8A` |
-| Optional paradigm / train / infer bands | `#E7F2E9` / `#FAD7C5` / `#EAF2FB` | muted |
-| Divider / arrows | — | `#4A6FA5` dashed |
-
 ## Forbidden
 
 - 两边完全不同输入导致不可比  

@@ -15,7 +15,7 @@ After the public scrub, renders drifted to:
 1. **RoT sparse** (`render_isf_band_routing_v2.py`) — white canvas, Material orange/blue **横条**（版式错）
 2. **Wrong cream** (`render_isf_type_a.py`) — 色板近似但 **横排流水线**，不是金标准竖 Policy
 3. Skill 曾误成「等用户说换风格」或「永远只给奶油/莫兰迪二选一」——应改为：  
-   **有金标准先照抄 `PROJECT_EXAMPLES.md`；无母版再从 8 核心自选；多解才问。**
+   **AI 按 Method 从 8 核心自选；多解时主动问适配子集。**
 
 **金标准版式（`agent-panel`）：** `scripts/render_tool_aware_framework_fig.py`  
 左列 Input/Band → **竖向 peach Policy** → 中间轨迹卡 → 右 Tool Bank → 底栏蓝 SFT / 紫 GRPO。  
@@ -23,6 +23,6 @@ After the public scrub, renders drifted to:
 
 ## Restore path
 
-1. Agent 环 → 直接复制上列金标准脚本改标签；无母版且结构唯一 → 自选 look。  
+1. 结构唯一 → AI 自选对应 look 绘制（Agent 环 → 上列金标准脚本）。  
 2. 结构多解 → AI 主动问 2–3 个适配核心（从 8 心里筛）。  
 3. 禁止稀疏横条冒充 `agent-panel`；禁止风格菜单缩成固定两种。

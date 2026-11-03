@@ -2,12 +2,6 @@
 
 Run this checklist before telling the user the figure is done.
 
-## Style routing
-- [ ] Prefer **copy** from `styles/PROJECT_EXAMPLES.md` gold PPTX/scripts when Method fits
-- [ ] Did **not** reinvent layout while `tool_aware_*` / `atar_*` templates exist
-- [ ] No mother template → then pick from 8 cores; multi-hit → **主动问** 2–3 options
-- [ ] Agent figures keep vertical peach Policy cream shell (not sparse L→R strip)
-
 ## Content
 - [ ] Modules / losses / numbers match Method (nothing invented)
 - [ ] Novel block appears once (peach hero); inset explains mechanism

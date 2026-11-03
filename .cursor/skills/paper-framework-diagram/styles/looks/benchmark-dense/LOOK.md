@@ -25,18 +25,6 @@ generation and evaluation dual bands, flat vector academic
 基准构建管线, 嵌套面板, logo墙, 标注UI, 指标砖, 生成+评测双带
 ```
 
-## Palette
-
-| Role | Fill | Stroke |
-|------|------|--------|
-| Generation panel | `#EAF2FB` | `#A8BFD4` |
-| QC / annotation panel | `#FFF8EC` | `#E0D2B8` |
-| Evaluation / hub | `#F0EAF8` | `#D0C4E0` |
-| Metric tile OK | `#D8F0D8` | `#5A9A5A` |
-| Metric tile warn | `#FAD7C5` | `#C48B6A` |
-| Metric tile bad | `#FDECEC` | `#C47A8A` |
-| Canvas | `#FFFFFF` | — |
-
 ## Forbidden
 
 - 普通单模型 Method 滥用 logo 墙  
