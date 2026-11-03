@@ -34,7 +34,7 @@ Also follow this skill when another architecture-diagram skill is present;
 4. **True math** — `R_task` style ASCII is banned for symbols; use real subscripts.
 5. **Editable deliverable** — native PPTX shapes + SVG vector; never “PPTX =
    one pasted PNG” as the master.
-6. **Learn from the user’s real paper refs**, not misplaced GitHub demos.
+6. **先照抄本仓库金标准示例**（[`styles/PROJECT_EXAMPLES.md`](styles/PROJECT_EXAMPLES.md)），再谈 8 look；勿学死路由。
 
 ## Host portability
 
@@ -57,17 +57,14 @@ with this one, but this file remains complete on its own.
 
 | Source | Use? |
 |--------|------|
-| User-attached paper figures / `figures/refs_real/` | **Yes — primary** |
-| Prior good exports in this project | Yes — keep style continuity |
-| Daisy / GitHub `examples/*.svg` demos | Only if user has no better refs; treat as weak fallback |
-| One-shot AI “concept boards” | Optional exploration only; **never** final technical figure |
+| **本仓库金标准示例** [`styles/PROJECT_EXAMPLES.md`](styles/PROJECT_EXAMPLES.md) | **Yes — 最高优先：直接照抄改标签** |
+| User-attached paper figures / 当次附图 | Yes — 指定「照这个」时跟附图 |
+| Prior good exports in this project | Yes — 保持连续性 |
+| Daisy / GitHub `examples/*.svg` demos | Weak fallback only |
+| One-shot AI “concept boards” | Optional exploration only; **never** final |
 
-If the user says a repo’s examples are wrong, **discard them immediately** and
-rebuild from their supplied figures.
-
-Canonical style refs when available: whatever the user placed under
-`figures/refs_real/` (or attached). Treat each as a **style sample**, not a
-layout template to copy for every paper.
+**实操默认：** 有新论文 Method 时，打开示例 A 的 PPTX/脚本（奶油 Agent）或已有同构成图，**复制版式只换模块名**。  
+8 look 路由是后备分类，**不是**每次从零选型的教条。
 
 ---
 
@@ -235,21 +232,18 @@ results.
 [`styles/looks/CATALOG.md`](styles/looks/CATALOG.md)）。路由：  
 [`styles/router.md`](styles/router.md) 与 [`styles/DESIGN_GRAMMAR.md`](styles/DESIGN_GRAMMAR.md)。
 
-### 风格怎么定（优先序）
+### 风格怎么定（优先序 · 务实）
 
-1. **用户点名 / 附图「照这个」** → 跟用户。  
-2. **否则 AI 读 Method，按图结构自己选**（结构表 → 8 核心之一）；一句话告知后直接画。  
-   这是默认路径——**不要等用户说「换风格」才动**。  
-3. **结构命中 ≥2 个同样合理的核心 look** → **AI 主动问用户**，只列**本次 Method 适配的候选**  
-   （从 8 心里筛 2–3 个，带一句「为何适合」），等用户选完再画。  
-   **禁止**每次都只甩奶油 vs 莫兰迪；无关 look 不要塞进菜单。  
-4. 落笔前打开所选 `LOOK.md`，注入 Design thinking + Prompt keywords。
+1. **本仓库已有金标准示例** → **直接照抄**（见 [`styles/PROJECT_EXAMPLES.md`](styles/PROJECT_EXAMPLES.md)）。  
+   - Agent / Tool / 轨迹 / SFT+RL → 复制 `scripts/render_tool_aware_framework_fig.py`  
+     （或 `figures/tool_aware_vlm_grpo_framework_editable.pptx` 的版式），只改文案与芯片。  
+   - 已有同构成图（如 ATAR）→ 同样复制改标签即可。  
+2. **用户点名 / 附图「照这个」** → 跟用户。  
+3. **没有可抄示例时** → 再按图结构从 8 核心里选一套；多解才主动问 2–3 个选项。  
+4. 落笔可扫一眼对应 `LOOK.md` 色板，但**不要**为遵守文档而推翻可用母版。
 
-粗分 Type A/B/C 见 [`styles/TYPE_RECIPES.md`](styles/TYPE_RECIPES.md)，只是快捷标签；**真正决策面是 8 核心 look**。  
-`agent-panel` 金标准版式见 `scripts/render_tool_aware_framework_fig.py`（竖 Policy，非横条冒充）。
-
-Method families（选构图时参考）：system / algorithm / data pipeline /
-protocol / learning / hybrid — **按结构归类，不按是否大模型归类**。
+**禁止学死：** 有示例 A/B 还从零重排版、重辩 look、画成稀疏横条。  
+粗分 Type / 8 look 见 `TYPE_RECIPES.md` / `CATALOG.md`，仅作无母版时的后备。
 
 ---
 
@@ -311,31 +305,30 @@ Suggested paths:
 - Wrong/misplaced GitHub demo grammar when user gave real refs
 - Invented modules / numbers not in Method
 - PPTX = pasted PNG only
-- Waiting for the user to say「换风格」才选 look（默认应由 AI 按 Method 自选或主动问）
+- 有 `tool_aware_*` / `atar_*` 母版却重造布局、或死磕 8 look 流程不抄示例
 - Always offering only cream vs Morandi when other of the **8** cores fit better
 - Dumping all 8 looks as a blind menu unrelated to the Method
 - Smile-face / emoji people as scientific placeholders
-- Copying the previous paper’s layout with only labels swapped
+- 把**无关**旧论文的模块硬套进新 Method（金标准母版照抄改标签除外，见 `PROJECT_EXAMPLES.md`）
 - Green-screen / white-box icons pasted into PPTX without 抠图
 - Replacing cream `agent-panel` gold layout with a sparse L→R strip and calling it the same style
 
 ---
 
-## Style selection (AI decides; ask only when ambiguous)
+## Style selection（先抄示例，再谈路由）
 
-Via [`styles/router.md`](styles/router.md) / [`styles/looks/CATALOG.md`](styles/looks/CATALOG.md) — **8 cores**:
-`agent-panel` · `morandi-pipeline` · `rl-grpo-chain` · `stage-band-pastel` ·
-`dual-modality-gradient` · `paradigm-compare` · `benchmark-dense` · `method-overview-flat`.
+金标准清单：[`styles/PROJECT_EXAMPLES.md`](styles/PROJECT_EXAMPLES.md)。  
+后备 8 cores 见 [`styles/router.md`](styles/router.md) / [`styles/looks/CATALOG.md`](styles/looks/CATALOG.md)。
 
 | 情况 | 行为 |
 |------|------|
+| 有同类金标准（如 Agent → `tool_aware_*`） | **照抄脚本/PPT，只换 Method 文案** |
 | 用户点名 / 附图指定 | 跟用户 |
-| Method 结构**唯一**匹配 | AI **自选**该 `composition × look`，一句话告知，直接画 |
-| Method 结构**多解**（≥2 个核心都合理） | AI **主动问**：只列适配候选（2–3 个）+ 各一句理由，用户选后再画 |
-| 用户事后要换 / 对比 | 从 8 心里换一套合法组合；多套并存时文件名区分，勿覆盖 |
+| 无母版且结构唯一 | 自选 `composition × look`，一句话告知后画 |
+| 无母版且多解 | 主动问 2–3 个适配候选后再画 |
+| 用户事后要换 / 对比 | 换 look 或另存文件名，勿覆盖 |
 
-`agent-panel` 版式真源：竖向 peach Policy + 中间轨迹 + 右 Tool Bank + 蓝 SFT/紫 GRPO  
-（`scripts/render_tool_aware_framework_fig.py`）。**禁止**横条流水线冒充。
+`agent-panel` 母版：`scripts/render_tool_aware_framework_fig.py`（竖 Policy + 轨迹 + Tool Bank）。**禁止**横条流水线冒充。
 
 ---
 

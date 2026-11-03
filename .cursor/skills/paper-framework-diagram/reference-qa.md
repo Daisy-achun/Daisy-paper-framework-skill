@@ -3,11 +3,10 @@
 Run this checklist before telling the user the figure is done.
 
 ## Style routing
-- [ ] Look chosen from the **8 cores** via Method structure (AI self-select), not a fixed cream/Morandi binary
-- [ ] If ≥2 cores fit equally → **主动问**用户（2–3 个适配选项）后再画
-- [ ] Did **not** wait for the user to say「换风格」before selecting
-- [ ] `agent-panel` uses vertical peach Policy gold layout (not sparse L→R strip)
-- [ ] Opened the locked `LOOK.md` Design thinking + Prompt keywords before drawing
+- [ ] Prefer **copy** from `styles/PROJECT_EXAMPLES.md` gold PPTX/scripts when Method fits
+- [ ] Did **not** reinvent layout while `tool_aware_*` / `atar_*` templates exist
+- [ ] No mother template → then pick from 8 cores; multi-hit → **主动问** 2–3 options
+- [ ] Agent figures keep vertical peach Policy cream shell (not sparse L→R strip)
 
 ## Content
 - [ ] Modules / losses / numbers match Method (nothing invented)

@@ -65,11 +65,13 @@ def audit_docs() -> list[str]:
     catalog = (ROOT / "styles" / "looks" / "CATALOG.md").read_text(encoding="utf-8")
     qa = (ROOT / "reference-qa.md").read_text(encoding="utf-8")
 
+    examples = (ROOT / "styles" / "PROJECT_EXAMPLES.md").read_text(encoding="utf-8")
     for name, text, needles in [
-        ("SKILL.md", skill, ["按图结构自己选", "主动问用户", "8 个核心"]),
-        ("router.md", router, ["唯一命中", "主动问", "≥2 个合理核心"]),
-        ("CATALOG.md", catalog, ["AI 按 Method 结构自选", "主动问"]),
-        ("reference-qa.md", qa, ["Style routing", "8 cores", "主动问"]),
+        ("SKILL.md", skill, ["直接照抄", "PROJECT_EXAMPLES", "主动问"]),
+        ("router.md", router, ["项目示例照抄", "主动问", "禁止"]),
+        ("CATALOG.md", catalog, ["先照抄", "主动问", "PROJECT_EXAMPLES"]),
+        ("PROJECT_EXAMPLES.md", examples, ["tool_aware_vlm_grpo", "render_tool_aware_framework_fig", "照抄"]),
+        ("reference-qa.md", qa, ["Style routing", "PROJECT_EXAMPLES", "copy"]),
     ]:
         for n in needles:
             if n not in text:

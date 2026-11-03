@@ -2,7 +2,8 @@
 
 **配方真源：** [`../TYPE_RECIPES.md`](../TYPE_RECIPES.md) + 金标准脚本  
 `scripts/render_tool_aware_framework_fig.py` / 用户 `figures/tool_aware_vlm_grpo_framework_editable.pptx`。  
-Method 有 Tool/轨迹控制环时，AI 通常自选本 look；若同时强匹配其它核心（如 `rl-grpo-chain`），应主动问用户，而非死锁。
+Method 有 Tool/轨迹控制环时：**直接复制** `scripts/render_tool_aware_framework_fig.py` /  
+`figures/tool_aware_vlm_grpo_framework_editable.pptx`，只换标签。勿重排成横条流水线。
 
 ## One-line vibe
 
