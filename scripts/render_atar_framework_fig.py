@@ -70,7 +70,7 @@ SVG = f'''<?xml version="1.0" encoding="UTF-8"?>
   </defs>
   <rect width="{W}" height="{H}" fill="#FFFFFF"/>
 
-  <text x="24" y="28" class="t tb" font-size="17">Fig. 1. ATAR — Agentic Tool-Augmented Reasoning for Image Forgery Detection</text>
+  <text x="24" y="28" class="t tb" font-size="16">Fig. 1. ATAR — Agentic Tool-Augmented Reasoning for Explainable Image Forgery Detection</text>
   <g transform="translate(1020,10)">
     <text x="0" y="14" font-size="14">🔥</text><text x="20" y="14" class="t" font-size="12">Trainable / LoRA</text>
     <text x="160" y="14" font-size="14">❄</text><text x="180" y="14" class="t" font-size="12">Frozen tools</text>
@@ -88,13 +88,13 @@ SVG = f'''<?xml version="1.0" encoding="UTF-8"?>
 
   <rect x="36" y="272" width="118" height="72" rx="6" fill="#D8F0D8" stroke="#5A9A5A"/>
   <text x="95" y="296" class="t tb" font-size="11" text-anchor="middle">High-level</text>
-  <text x="95" y="314" class="t" font-size="10" text-anchor="middle" fill="#2A7A3A">semantics</text>
-  <text x="95" y="332" class="t" font-size="10" text-anchor="middle" fill="#555">crop / magnify</text>
+  <text x="95" y="314" class="t" font-size="10" text-anchor="middle" fill="#2A7A3A">physics / sense</text>
+  <text x="95" y="332" class="t" font-size="10" text-anchor="middle" fill="#555">→ crop region</text>
 
   <rect x="36" y="354" width="118" height="72" rx="6" fill="#FAD7C5" stroke="#C48B6A"/>
   <text x="95" y="378" class="t tb" font-size="11" text-anchor="middle">Low-level</text>
-  <text x="95" y="396" class="t" font-size="10" text-anchor="middle" fill="#6A4030">artifacts</text>
-  <text x="95" y="414" class="t" font-size="10" text-anchor="middle" fill="#555">call tools</text>
+  <text x="95" y="396" class="t" font-size="10" text-anchor="middle" fill="#6A4030">signal anomaly</text>
+  <text x="95" y="414" class="t" font-size="10" text-anchor="middle" fill="#555">→ forensic tools</text>
 
   <line x1="154" y1="130" x2="186" y2="160" stroke="#4A6FA5" stroke-width="1.4" marker-end="url(#a)"/>
   <rect x="186" y="86" width="228" height="342" rx="8" fill="#F7D6C8" stroke="#C48B6A" stroke-width="2" filter="url(#sh)"/>
@@ -112,9 +112,9 @@ SVG = f'''<?xml version="1.0" encoding="UTF-8"?>
 
   <rect x="204" y="298" width="192" height="112" rx="6" fill="#FAD7C5" stroke="#C48B6A" stroke-width="1.4"/>
   <text x="300" y="322" class="t tb" font-size="12" text-anchor="middle">Forensic loop</text>
-  <text x="300" y="344" class="t" font-size="11" text-anchor="middle">analyze → reason</text>
-  <text x="300" y="366" class="t" font-size="11" text-anchor="middle">→ evidence</text>
-  <text x="300" y="392" class="t tm" font-size="11" text-anchor="middle" fill="#6A5A40">paths switchable</text>
+  <text x="300" y="344" class="t" font-size="11" text-anchor="middle">experiment → reason</text>
+  <text x="300" y="366" class="t" font-size="11" text-anchor="middle">→ scientific evidence</text>
+  <text x="300" y="392" class="t tm" font-size="11" text-anchor="middle" fill="#6A5A40">dual paths switchable</text>
 
   <line x1="414" y1="200" x2="444" y2="160" stroke="#4A6FA5" stroke-width="1.4" marker-end="url(#a)"/>
   <line x1="414" y1="240" x2="444" y2="260" stroke="#4A6FA5" stroke-width="1.3" marker-end="url(#a)"/>
@@ -191,15 +191,15 @@ SVG = f'''<?xml version="1.0" encoding="UTF-8"?>
 
   <rect x="364" y="516" width="150" height="100" rx="6" fill="#FFF" stroke="#B0B0B0"/>
   <text x="376" y="542" class="t tb" font-size="11">3 Teacher</text>
-  <text x="376" y="562" class="t" font-size="11" fill="#333">235B guide</text>
-  <text x="376" y="582" class="t" font-size="10" fill="#555">hit / refine / GT</text>
-  <text x="376" y="600" class="t tb" font-size="10" fill="#5B7A9D">verify traj</text>
+  <text x="376" y="562" class="t" font-size="11" fill="#333">235B-A22B</text>
+  <text x="376" y="582" class="t" font-size="10" fill="#555">hit / irr. / GT</text>
+  <text x="376" y="600" class="t tb" font-size="10" fill="#5B7A9D">auto-verify</text>
 
   <rect x="526" y="516" width="150" height="100" rx="6" fill="#FFF" stroke="#C48B6A"/>
   <text x="538" y="542" class="t tb" font-size="11">4 LoRA SFT</text>
-  <text x="538" y="562" class="t" font-size="11" fill="#333">8B policy</text>
-  <text x="538" y="582" class="t" font-size="10" fill="#555">gen tokens only</text>
-  <text x="538" y="600" class="t tb" font-size="10" fill="#C48B6A">🔥 format OK</text>
+  <text x="538" y="562" class="t" font-size="11" fill="#333">8B · projector</text>
+  <text x="538" y="582" class="t" font-size="10" fill="#555">❄ vision enc.</text>
+  <text x="538" y="600" class="t tb" font-size="10" fill="#C48B6A">🔥 gen tokens</text>
 
   <rect x="40" y="634" width="636" height="96" rx="6" fill="#D6E6F5" stroke="#5B7A9D"/>
   <text x="56" y="666" class="t tb" font-size="12">General Experience SFT · Forensics Curriculum Learning</text>
@@ -209,8 +209,8 @@ SVG = f'''<?xml version="1.0" encoding="UTF-8"?>
   <text x="728" y="496" class="t tb" font-size="15">(b2) Stage 2 · Tool Prior GRPO + Evidence Reward</text>
 
   <rect x="728" y="516" width="200" height="86" rx="6" fill="#E7F2E9" stroke="#5A9A5A"/>
-  <text x="828" y="546" class="t tb" font-size="12" text-anchor="middle">λ curriculum</text>
-  <text x="828" y="570" class="t" font-size="11" text-anchor="middle" fill="#2A7A3A">Top-K → mid → self</text>
+  <text x="828" y="546" class="t tb" font-size="12" text-anchor="middle">λ tool prior</text>
+  <text x="828" y="570" class="t" font-size="11" text-anchor="middle" fill="#2A7A3A">≥0.7 Top-K · mid · self</text>
   <text x="828" y="590" class="t" font-size="10" text-anchor="middle" fill="#555">low-level only</text>
 
   <rect x="940" y="516" width="200" height="86" rx="6" fill="#FDECEC" stroke="#C47A8A"/>
@@ -231,7 +231,7 @@ SVG = f'''<?xml version="1.0" encoding="UTF-8"?>
   <text x="967" y="660" class="t" font-size="10" text-anchor="middle" fill="#555">localize F1</text>
   <rect x="1056" y="616" width="150" height="58" rx="5" fill="#FFF" stroke="#5B7A9D"/>
   <text x="1131" y="640" class="t tb tm" font-size="13" text-anchor="middle">{r_sub('3', 13)}</text>
-  <text x="1131" y="660" class="t" font-size="10" text-anchor="middle" fill="#555">{c_sub('1')}+{c_sub('2')}+{c_sub('3')}</text>
+  <text x="1131" y="660" class="t" font-size="10" text-anchor="middle" fill="#555">strat·evid·consist</text>
   <rect x="1220" y="616" width="144" height="58" rx="5" fill="#FFF" stroke="#C48B6A"/>
   <text x="1292" y="640" class="t tb tm" font-size="12" text-anchor="middle">{r_sub('fmt', 12)}</text>
   <text x="1292" y="660" class="t" font-size="10" text-anchor="middle" fill="#555">tag / call OK</text>
@@ -343,7 +343,7 @@ def write_native_pptx():
     slide = prs.slides.add_slide(prs.slide_layouts[6])
 
     txt(slide, 24, 6, 980, 28,
-        [("Fig. 1. ATAR — Agentic Tool-Augmented Reasoning for Image Forgery Detection", 16, True, False, "#222")],
+        [("Fig. 1. ATAR — Agentic Tool-Augmented Reasoning for Explainable Image Forgery Detection", 16, True, False, "#222")],
         PP_ALIGN.LEFT)
     txt(slide, 1020, 8, 300, 22, [("🔥 Trainable/LoRA   ❄ Frozen", 11, False, False, "#555")], PP_ALIGN.LEFT)
 
@@ -356,9 +356,9 @@ def write_native_pptx():
     box(slide, 36, 208, 118, 52, "#D6E6F5", "#5B7A9D")
     txt(slide, 36, 214, 118, 40, [("Dual-stream", 11, True, False, "#222"), ("cues → path", 10, False, False, "#555")])
     box(slide, 36, 272, 118, 72, "#D8F0D8", "#5A9A5A")
-    txt(slide, 36, 280, 118, 56, [("High-level", 11, True, False, "#222"), ("semantics", 10, False, False, "#2A7A3A"), ("crop / magnify", 10, False, False, "#555")])
+    txt(slide, 36, 280, 118, 56, [("High-level", 11, True, False, "#222"), ("physics / sense", 10, False, False, "#2A7A3A"), ("→ crop region", 10, False, False, "#555")])
     box(slide, 36, 354, 118, 72, "#FAD7C5", "#C48B6A")
-    txt(slide, 36, 362, 118, 56, [("Low-level", 11, True, False, "#222"), ("artifacts", 10, False, False, "#6A4030"), ("call tools", 10, False, False, "#555")])
+    txt(slide, 36, 362, 118, 56, [("Low-level", 11, True, False, "#222"), ("signal anomaly", 10, False, False, "#6A4030"), ("→ forensic tools", 10, False, False, "#555")])
 
     box(slide, 186, 86, 228, 342, "#F7D6C8", "#C48B6A", 2.0)
     txt(slide, 186, 94, 228, 56,
@@ -371,8 +371,8 @@ def write_native_pptx():
     txt(slide, 248, 242, 104, 26, [("<answer>", 11, True, False, "#222")])
     box(slide, 204, 298, 192, 112, "#FAD7C5", "#C48B6A", 1.4)
     txt(slide, 204, 308, 192, 90,
-        [("Forensic loop", 12, True, False, "#222"), ("analyze → reason", 11, False, False, "#333"),
-         ("→ evidence", 11, False, False, "#333"), ("paths switchable", 11, True, True, "#6A5A40")])
+        [("Forensic loop", 12, True, False, "#222"), ("experiment → reason", 11, False, False, "#333"),
+         ("→ scientific evidence", 11, False, False, "#333"), ("dual paths switchable", 11, True, True, "#6A5A40")])
 
     box(slide, 444, 86, 536, 342, "#FFFFFF", "#D0C4B0")
     txt(slide, 460, 94, 500, 22, [("Example trajectories", 13, True, False, "#222")], PP_ALIGN.LEFT)
@@ -420,8 +420,8 @@ def write_native_pptx():
     steps = [
         (40, "1 Instance", "MLLM + SAM", "mask → objects", "labels / boxes", "#2A7A3A"),
         (202, "2 Tool eval", "ΔAUC all 22", "first / best / Top-K", "drop if <0.15", "#B05050"),
-        (364, "3 Teacher", "235B guide", "hit / refine / GT", "verify traj", "#5B7A9D"),
-        (526, "4 LoRA SFT", "8B policy", "gen tokens only", "format OK", "#C48B6A"),
+        (364, "3 Teacher", "235B-A22B", "hit / irr. / GT", "auto-verify", "#5B7A9D"),
+        (526, "4 LoRA SFT", "8B · projector", "❄ vision enc.", "🔥 gen tokens", "#C48B6A"),
     ]
     for x, t1, t2, t3, t4, col in steps:
         box(slide, x, 516, 150, 100, "#FFFFFF", "#C48B6A" if "LoRA" in t1 else "#B0B0B0")
@@ -439,7 +439,7 @@ def write_native_pptx():
         [("(b2) Stage 2 · Tool Prior GRPO + Evidence Reward", 14, True, False, "#222")], PP_ALIGN.LEFT)
     box(slide, 728, 516, 200, 86, "#E7F2E9", "#5A9A5A")
     txt(slide, 728, 528, 200, 66,
-        [("λ curriculum", 12, True, False, "#222"), ("Top-K → mid → self", 11, False, False, "#2A7A3A"),
+        [("λ tool prior", 12, True, False, "#222"), ("≥0.7 Top-K · mid · self", 11, False, False, "#2A7A3A"),
          ("low-level only", 10, False, False, "#555")])
     box(slide, 940, 516, 200, 86, "#FDECEC", "#C47A8A")
     txt(slide, 940, 528, 200, 66,
@@ -457,7 +457,7 @@ def write_native_pptx():
     cards = [
         (728, [("R", False), ("1", True)], "class label", "#5A9A5A"),
         (892, [("R", False), ("2", True)], "localize F1", "#5B7A9D"),
-        (1056, [("R", False), ("3", True)], "c1+c2+c3", "#5B7A9D"),
+        (1056, [("R", False), ("3", True)], "strat·evid·consist", "#5B7A9D"),
         (1220, [("R", False), ("fmt", True)], "tag / call OK", "#C48B6A"),
     ]
     for x, segs, desc, st in cards:
